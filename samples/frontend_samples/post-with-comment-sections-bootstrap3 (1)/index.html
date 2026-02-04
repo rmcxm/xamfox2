@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="UTF-8">
+  <title>Post with comment sections - Bootstrap3</title>
+  
+  
+  <link rel='stylesheet prefetch' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css'>
+
+      <link rel="stylesheet" href="css/style.css">
+
+  
+</head>
+
+<body>
+
+  <div class="col-sm-10">
+        <div class="panel">
+          <div class="block score_section">
+            <div>
+              <button type="button" class="thumb_btn btn btn-default btn-sm">
+                <span class="glyphicon glyphicon-thumbs-up"></span> 
+              </button>
+              <div id="score_board"> 0 </div>
+              <button type="button" class="thumb_btn btn btn-default btn-sm">
+                <span class="glyphicon glyphicon-thumbs-down"></span>
+              </button>
+            </div>       
+            
+          </div>
+          <div class="block content_section">
+            <p class="content_text"> 
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            <div>
+              <div>
+                <p> by Anonymous <p>
+              </div>              
+              <button id="comment_btn" type="button" class="btn btn-default btn-s">
+                <span class="glyphicon glyphicon-comment"></span> Comments
+              </button>
+              <button id="comment_btn" type="button" class="btn btn-default btn-s">
+                <span class="glyphicon glyphicon-save"></span> Save
+              </button>
+            </div>            
+          </div>
+        </div>
+  <div class="comment_section">
+    <div class="comment_content panel">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      <br><br>
+      by Anonymous
+    </div>
+      <button id="view_more_section" type="button" class="btn btn-default btn-s"><span class="glyphicon glyphicon-arrow-down">
+      </span> View More</button>      
+    <div class="comment_content panel">
+      <p> Comment</p>
+      <textarea class="comment_box">
+      </textarea>
+      <button type="button" class="btn btn-default btn-s"> <span class="glyphicon glyphicon-send"></span> Comment </button>
+    </div>
+    
+  </div>
+</div>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js'></script>
+
+  
+
+    <script  src="js/index.js"></script>
+
+
+
+
+</body>
+
+</html>

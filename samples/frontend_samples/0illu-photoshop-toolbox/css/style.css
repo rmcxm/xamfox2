@@ -1,0 +1,195 @@
+body {
+  font-family: "open sans", "roboto", "helvetica", san-serif;
+  font-size: 12px;
+  background-color: #000;
+}
+
+#toolbar-wrap {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+#toolbar-wrap > div {
+  min-height: 20px;
+  min-width: 20px;
+}
+
+#toolbar {
+  width: 80px;
+  position: relative;
+  height: 690px;
+}
+#toolbar img {
+  width: 38px;
+}
+#toolbar .mover {
+  position: absolute;
+  right: 0;
+  top: 3px;
+  width: 3px;
+  height: 31px;
+  background-color: #F28973;
+  -webkit-transition: all 0.5s cubic-bezier(0.87, -0.41, 0.19, 1.44);
+  transition: all 0.5s cubic-bezier(0.87, -0.41, 0.19, 1.44);
+  -webkit-box-shadow: -1px 0 8px 0 rgba(0, 0, 0, 0.3);
+          box-shadow: -1px 0 8px 0 rgba(0, 0, 0, 0.3);
+}
+#toolbar ul {
+  list-style: none;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin: 0 auto;
+  padding: 7px 0 16px 4px;
+  height: 100%;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+#toolbar ul li {
+  width: 34px;
+  height: 24px;
+  display: block;
+  margin-left: -2px;
+  color: transparent;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  border-radius: 2px;
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  position: relative;
+  font-size: 0;
+}
+#toolbar ul li + li {
+  margin-top: 3px;
+}
+#toolbar ul li:last-child {
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+}
+#toolbar ul li:nth-last-child(2) {
+  position: absolute;
+  bottom: 31px;
+  left: 4px;
+}
+#toolbar ul li:nth-last-child(3) {
+  position: absolute;
+  bottom: 60px;
+  height: 54px;
+  left: 4px;
+}
+#toolbar ul li:hover {
+  border: 1px solid #FFE07D;
+  cursor: pointer;
+  -webkit-box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+#toolbar ul li:hover:before {
+  background-color: #FFE07D;
+  width: 20px;
+}
+#toolbar ul li:hover:after {
+  background-color: #FFE07D;
+  -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+          box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+#toolbar ul li.active {
+  border: 1px solid #F28973;
+  cursor: pointer;
+}
+#toolbar ul li.active:before {
+  background-color: #F28973;
+  width: 20px;
+}
+#toolbar ul li.active:after {
+  background-color: #F28973;
+}
+#toolbar ul li:before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1px;
+  background-color: #CCCCCC;
+  margin-top: 11px;
+  right: -21px;
+  -webkit-transition: width 0.3s ease-out;
+  transition: width 0.3s ease-out;
+}
+#toolbar ul li:after {
+  width: 10px;
+  height: 10px;
+  background-color: #CCCCCC;
+  display: block;
+  margin: 6px 0;
+  padding: 0;
+  border-radius: 50%;
+  position: absolute;
+  content: "";
+  left: 50px;
+  -webkit-transition: all 0.3s ease-in;
+  transition: all 0.3s ease-in;
+}
+
+#tool-detail {
+  width: 520px;
+  background-color: #fff;
+}
+#tool-detail #detail-body {
+  border-left: 1px solid #d4d4d4;
+  height: 100%;
+  background-color: #fff;
+}
+#tool-detail .detail-section {
+  display: block;
+  height: 0;
+  overflow: hidden;
+  opacity: 0;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+#tool-detail .detail-section.active {
+  display: block;
+  overflow: visible;
+  opacity: 1;
+}
+#tool-detail .detail-section header {
+  padding: 25px;
+  background-color: #000;
+  background-image: linear-gradient(-188deg, #EEF2F3 0%, #C4E0E5 83%);
+}
+#tool-detail .detail-section header h3 {
+  font-size: 2.5em;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #454D56;
+}
+#tool-detail .detail-section header img {
+  -webkit-box-shadow: 0 5px 20px 5px rgba(0, 0, 0, 0.15);
+          box-shadow: 0 5px 20px 5px rgba(0, 0, 0, 0.15);
+}
+#tool-detail .detail-section content p {
+  font-size: 1.6em;
+  padding: 25px;
+  color: #4a4a4a;
+}

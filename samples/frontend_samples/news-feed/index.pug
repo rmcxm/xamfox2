@@ -1,0 +1,78 @@
+// -- Navbar/Toolbar --
+navbar.nav#menu.text-center.slide-down
+  .container#menu-flex
+    // filter form
+    .col-xs-8.col-sm-7.col-md-6.text-left#filters
+      input.input-lg#filter-by(placeholder="@user #tag location")
+      .btn-group-vertical#order-criterias
+        button.btn.btn-xs.order.order-selected date
+        button.btn.btn-xs.order stars
+    // Logo
+    a.btn#logo.text-center.large
+      h1#logo-name Feed
+      img#logo-img(src="https://scontent.ffln1-1.fna.fbcdn.net/v/t1.0-9/21317839_10154612601002581_8258726979186482450_n.jpg?oh=76d1c04ce902c51a9569350d5fd33f35&oe=5A56EADE")
+
+// -- Timeline --
+.container.text-center#main-container
+  .col-xs-12.col-sm-10.col-sm-offset-1.col-md-8.col-md-offset-2
+    #timeline-header
+    #timeline
+    a#go-back-up.btn.style.slide-down
+      i.fa.fa-arrow-up.fa-3x
+      p back to top
+footer#footer.text-center
+  p @warkentien2
+
+// -- Templates --
+
+// post template
+script(type="text/template", data-template="postTemplate")
+  .media.border-bottom
+    a.media-left(href="#")
+      img.media-object(src="{{post.user.picture}}", alt="{{post.user.username}}").avatar.user
+    .media-body.text-left
+      h4.media-heading.inline
+        a.style.user @{{post.user.username}}
+      h5.inline 
+        span.location &nbsp;{{post.user.location}}
+        span &nbsp;- {{post.date}}
+      h3.content {{post.content}}
+      a.btn.btn-sm.style.like
+        i.fa.fa-thumbs-o-up
+        h6.inline &nbsp;{{post.likes}}
+      .rating.inline.style
+        i.fa.fa-star-o(data-id="1")
+        i.fa.fa-star-o(data-id="2")
+        i.fa.fa-star-o(data-id="3")
+        i.fa.fa-star-o(data-id="4")
+        i.fa.fa-star-o(data-id="5")
+        
+// profile template
+script(type="text/template", data-template="userTemplate")
+  .row.focus
+    #focus-user
+      img(src="{{post.user.picture}}", alt="{{post.user.username}}").avatar-large.user
+      h4#focus-title.user @{{post.user.username}}
+    #focus-info
+      p &nbsp;
+      h4.content.text-left {{post.user.bio}}
+      h5.style.text-right {{post.user.friends}} FRIENDS
+      
+// hashtag template
+script(type="text/template", data-template="hashtagTemplate")
+  .row.focus.text-center#hashtag
+    img(src="https://uploaddeimagens.com.br/images/001/074/414/thumb/Hashtag_Icon.png?1504487498", alt="{{hashtag}}")#hash
+    h2#hashtag-name &#35;{{hashtag}}
+    
+// location template
+script(type="text/template", data-template="locationTemplate")
+  .row.focus.text-center#location
+    img(src="https://uploaddeimagens.com.br/images/001/074/418/thumb/Location_Icon.png?1504487658", alt="{{post.user.location}}")#pin
+    h2#location-name {{post.user.location}}
+    
+// 404 template
+script(type="text/template", data-template="failTemplate")
+  .row.focus.text-center#search-fail
+    img(src="https://uploaddeimagens.com.br/images/001/074/420/thumb/nothing-here.png?1504487699", alt="searched name not found")#fail-face
+    h2#nothing-here Sorry, nothing here by that name.
+    h4.style-light use @ for usernames and # for hashtags

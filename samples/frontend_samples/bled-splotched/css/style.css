@@ -1,0 +1,19 @@
+@import url(https://fonts.googleapis.com/css?family=Kaushan+Script);
+
+body{
+  width:100%; 
+  overflow:hidden;
+  margin:0;
+  cursor:pointer;
+}
+h1{
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  -webkit-transform: translate( -50%, -50%);
+          transform: translate( -50%, -50%);
+  font-size:3em;
+  font-family: 'Kaushan Script', cursive;
+  -webkit-text-stroke: 1px hsla(0,0%,0%,.3);
+  color: transparent;
+}

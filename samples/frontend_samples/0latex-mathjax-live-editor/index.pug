@@ -1,0 +1,72 @@
+button.MathJaxUpdate MathJaxUpdate
+.landing-page
+  h1.title $\LaTeX$/MathJax Live Editor
+  p Create your own expressions in LaTeX very easiliy.
+  h2.subtitle Quick Guide
+  p In order to write mathematical expessions please choose them from table below, however for common expressions scuh as +, -, *, /, ^, thet will be automatically converted.
+  p In order to provide input box just click on an a box and do not enter any value to it.
+  small Choose mathematical expression by clicking them.
+hr
+.toolbar.container
+  .dropdown
+    input.dropdown-toggle(type='text')
+    .dropdown-text Trigonometry
+    ul.dropdown-content
+      li
+        button#sin $\sin\FormInput{}$
+      li
+        button#cos $\cos\FormInput{}$
+      li
+        button#tan $\tan\FormInput{}$
+      li
+        button#cot $\cot\FormInput{}$
+      li
+        button#csc $\csc\FormInput{}$
+      li
+        button#sec $\sec\FormInput{}$
+  .dropdown
+    input.dropdown-toggle(type='text')
+    .dropdown-text Other
+    ul.dropdown-content
+      li
+        button#sum $\sum^\FormInput{}_\FormInput{}$
+      li
+        button#prod $\prod^\FormInput{}_\FormInput{}$
+  .dropdown
+    input.dropdown-toggle(type='text')
+    .dropdown-text Templates
+    ul.dropdown-content
+      li
+        button#vertical-multiplication $\sum^\FormInput{}_\FormInput{}$
+      li
+        button#prod $\prod^\FormInput{}_\FormInput{}$
+.container
+  #choose.box
+    strong Fast Usage
+    br
+    small Choose mathematical expressions by clicking them
+    .flex
+      .col
+        .row
+          button#add $+$
+          button#subtract $-$
+          button#multiply $\cdot$
+          button#divide $\div$
+          button#equal $=$
+        .row
+          button#greater $>$
+          button#less $<$
+          button#greater-weak $\ge$
+          button#less-weak $\le$
+      .column
+        button#number $\FormInput{}$
+        button#fraction $\frac{\FormInput{}}{\FormInput{}}$
+        button#exponent $\FormInput{}^{\FormInput{}}$
+
+  .flex
+    #input.box(contenteditable='') $$\cot{\FormInput{id}}$$
+    #output.box
+      small Here will appear your ouput.
+  #latex.box
+    small And here you can find your code in $\LaTeX$.
+

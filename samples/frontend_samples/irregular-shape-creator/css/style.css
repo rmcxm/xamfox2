@@ -1,0 +1,23 @@
+body{margin: 0;font-family: sans-serif;  background-color: #6F7494}
+header{clear: both; overflow: hidden;}
+#legend{font-size: 3.2vh; font-family: 'Raleway', cursive;  float: left; color: white;}
+.legend-top{font-weight: 800; border-bottom: solid 1px #fff; padding-bottom: 0.7vh; margin-bottom: 0.7vh;}
+.legend-bottom{font-weight: 300; clear: both;}
+
+#wrapper{display: flex;  padding: 2vh 5vh;flex-flow: row wrap;}
+#wrapper > * {flex: 1 100%;}
+#main { flex: 3 0px; text-align: center;  order: 2;}
+#side{ flex: 1; order: 1; }
+
+#toolbar{ padding: 2vh; box-shadow: #000 0 0 1vh; background-color:#fff; margin-top: 3vh;}
+#toolbar h3{margin:1vh 0;font-weight: 800; font-family: 'Raleway';}
+#toolbar .input-block{display: flex;  flex-direction: row; }
+#toolbar .input-block label{width: 20vh;}
+#toolbar .input-block input[type=range]{width:10vh; margin: 1vh; color: #000;}
+#toolbar .input-block input[type=number]{width:5vh; margin: 1vh;}
+
+#css{box-shadow: #000 0 0 1vh; padding: 2vh 1vh 0 1vh ;background-color:#fff; margin-top: 3vh;}
+#css h3{margin:0;font-weight: 800; font-family: 'Raleway';}
+pre{margin: 0;}
+#demo{border: solid 3vh #fff;  box-shadow: #000 0 0 15px; background-color:#fff;
+  background: radial-gradient(ellipse at center, #e6d75c 1%,#d8c100 100%); display: inline-block; }

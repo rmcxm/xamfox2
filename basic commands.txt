@@ -1,0 +1,172 @@
+go inside app dir
+sudo yum install npm
+npm init
+######### Warning - Add @2.3 specify version before installing
+npm install react react-dom --save-dev
+npm install babel-core babel-loader webpack --save-dev
+npm install es6
+npm install babel-preset-es2016 babel-preset-react --save-dev
+npm install express webpack
+npm install mongoose
+npm i axios react react-dom react-router
+npm i babel-preset-es2015 babel-preset-react babel-preset-stage-0
+npm i react-redux firebase node-uuid moment style
+npm i node-env-file
+npm i redux-thunk  redux  css@2.2.1 script
+npm i foundation sass jquery@2.2.1
+npm i foundation-sites@6.2.0 --save --save-dev
+npm uninstall jquery
+npm install --save-dev jquery@2.2.1
+npm install mongodb
+npm install semantic-ui --save
+npm install -g gulp
+cd semantic ; gulp build
+
+
+echo "# interact" >> README.md
+git init
+git add README.md
+git add .
+git commit -m "first commit"
+git remote add origin git@github.com:rmis7170/xamfox.git
+git push -u origin master
+git push origin master
+git remote rm origin
+git remote add origin git@github.com:rmis7170/xamfox.git
+
+
+mongod --dbpath=/run/media/rishabh/NewVolume/Repo/Projects/mongodatabase --port 27017
+mongod --dbpath=/run/media/rishabh/NewVolume/Repo/Projects/mongodatabase_v4.0 --port 27017
+mongo
+show dbs
+use xamfox
+db.dummy.insert( {Name:"xamfox.com"} );
+db.dummy.find()
+db.dummy.deleteMany({})
+https://docs.mongodb.com/manual/reference/method/db.collection.deleteMany/#db.collection.deleteMany
+try {
+   db.orders.deleteMany( { "client" : "Crude Traders Inc." } );
+} catch (e) {
+   print (e);
+}
+
+#find max
+db.thiscollection.find().sort({"thisfieldname":-1}).limit(1)
+https://www.geofftech.com/content/finding-min-and-max-values-mongodb/
+
+
+#mixin if else
+@mixin clearfix($width: 'auto') {
+
+  @if $width == 'auto' {
+
+    // if width is not passed, or empty do this
+
+  } @else {
+
+    display: inline-block;
+    width: $width;
+
+  }
+}
+
+uid :
+col.find({"UID":-1}).sort({"UID":-1})
+
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+
+
+#################alignment tweak###################################
+
+<div className='common-flex-top common-flex-column common-flex-center' style={{width: '100%', height: '100%'}}>
+  <div className='common-flex-top common-flex-row common-flex-center' style={{width: '100%'}}>
+    <div className='br-profile-basic-data-name' >
+      Rishabh Mishra
+    </div>
+  </div>
+
+  <div className='common-flex-top common-flex-row common-flex-center' style={{width: '100%'}} >
+    <div className='br-profile-basic-data-sex-country' >
+      M / India
+    </div>
+  </div>
+
+  <div className='common-flex-top common-flex-row common-flex-center' style={{width: '100%'}} >
+    <div className='br-profile-basic-data-title' >
+      Hey, I am God. I live in clouds.
+    </div>
+  </div>
+
+  <div className='common-flex-top common-flex-column common-flex-right ' style={{width: '100%'}}>
+    <div className='common-flex-top common-flex-column common-flex-right br-profile-basic-data-edit-button' >
+      <button>Edit</button>
+    </div>
+  </div>
+
+</div>
+
+
+
+.br-profile-basic-data-edit-button{
+  align-items: flex-end;
+  align-self: flex-end;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+###Notes
+*React components must start with uppercase letter or they will not render
+*Switch route to be used in some cases
+*Props variable for image didn't update if taken from this.state... works with this.props
+
+google-chrome --profile-directory=Default & google-chrome --profile-directory=rishabh2 & google-chrome --profile-directory=rishabh3 & google-chrome --profile-directory=rishabh4 & google-chrome --profile-directory=rishabh5 & google-chrome --profile-directory=rishabh6 & google-chrome --profile-directory=rishabh7 &
+
+###RAM cleanup - run as root (https://www.tecmint.com/clear-ram-memory-cache-buffer-and-swap-space-on-linux/)
+sync; echo 3 > /proc/sys/vm/drop_caches
+sync; echo 2 > /proc/sys/vm/drop_caches
+sync; echo 1 > /proc/sys/vm/drop_caches
+
+###Tools
+OUR CURRENT STACK :
+
+Our current stack is built (but not limited to) using
+Backend:, Scrapy (Python), Spring(JAVA), Laravel(PHP), MySQL, NoSQL , NGINX Plus,
+Frontend: Angular 5 + Ngrx/store 5
+Infrastructure: Google cloud platform (App engine, CloudSQL, BigQuery, PubSub, Firebase Hosting), Scrapy Cloud, Pusher.io(websockets), Getstream.io, Filestack, Postmarkapp, AS2 Gateway
+Tools: Beanstalkapp, Postman app, JIRA

@@ -1,0 +1,3 @@
+2018-09-12 12:58:12 [info]: Examfox https server listening at http://:::44333
+2018-09-12 13:00:15 [debug]: Req Id: b1517700-b65d-11e8-9eba-b9ed683cf4c0 Request cookies: req.cookies.useremail: undefined, req.cookies.sessionId: undefined, req.cookies.sessAuthId: undefined
+2018-09-12 13:00:15 [debug]: Req Id: b1517700-b65d-11e8-9eba-b9ed683cf4c0, Req URL: "/auth/sessVerify", Req headers: {"host":"localhost:44333","connection":"keep-alive","content-length":"2","origin":"https://localhost:44333","user-agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.140 Safari/537.36","content-type":"application/json","accept":"*/*","referer":"https://localhost:44333//","accept-encoding":"gzip, deflate, br","accept-language":"en-US,en;q=0.9"}

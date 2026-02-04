@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="UTF-8">
+  <title> Irregular Shape Creator</title>
+      <link href="https://fonts.googleapis.com/css?family=Raleway:300,800" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+  
+  
+      <link rel="stylesheet" href="css/style.css">
+
+  
+</head>
+
+<body>
+
+      <div id='wrapper'ng-app='shapeCreator' ng-controller="shapeCreatorCtrl">
+      <header>
+        <div id='legend'>
+          <div class='legend-top'>Irregolar Shape Creator</div>
+          <div class='legend-bottom'>Customize Border Radius and Size</div>
+        </div>
+      </header>
+      <div id='side'>
+        <div id='toolbar'>
+          <h3>Radius</h3>
+          <div ng-repeat='r in radius' class='input-block'>
+            <label>{{r.label}}</label>
+            <input type="range"  ng-model='r.val' min="0" max="100">
+            <input type='number' ng-model='r.val' min="0" max="100"/>
+          </div>
+          <h3>Size</h3>
+          <div class='input-block'>
+            <label>Width</label>
+            <input type="range"  ng-model='w' min="0" max="100">
+            <input type='number' ng-model='w'/>
+          </div>
+          <div class='input-block'>
+            <label>Height</label>
+            <input type="range"  ng-model='h' min="0" max="100">
+            <input type='number' ng-model='h'/><br>
+          </div>
+        </div>
+        <div id='css'>
+          <h3>Copy and paste in your css</h3>
+          <pre>
+            <code>
+border-radius: {{radius.r1.val}}% {{radius.r2.val}}% {{radius.r3.val}}% {{radius.r4.val}}% / {{radius.r5.val}}% {{radius.r6.val}}% {{radius.r7.val}}% {{radius.r8.val}}%;
+height: {{h}}vh;
+width:{{w}}vh;</code>
+          </pre>
+        </div>
+      </div>
+      <div id='main'>
+        <div id='demo'
+            style='border-radius: {{radius.r1.val}}% {{radius.r2.val}}% {{radius.r3.val}}% {{radius.r4.val}}% / {{radius.r5.val}}% {{radius.r6.val}}% {{radius.r7.val}}% {{radius.r8.val}}%; height: {{h}}vh; width:{{w}}vh'>
+        </div>
+      </div>
+
+    </div>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.6.1/angular.min.js'></script>
+
+  
+
+    <script  src="js/index.js"></script>
+
+
+
+
+</body>
+
+</html>

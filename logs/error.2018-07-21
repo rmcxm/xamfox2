@@ -1,0 +1,46 @@
+2018-07-21T08:56:12.359Z [31merror[39m: Hello again distributed logs
+2018-07-21T09:07:27.084Z [32minfo[39m: Hello again distributed logs
+2018-07-21T09:07:27.087Z [34mdebug[39m: Hello again distributed logs
+2018-07-21T09:07:27.088Z [31mwarning[39m: Hello again distributed logs
+2018-07-21T09:07:27.088Z [31merror[39m: Hello again distributed logs
+2018-07-21T09:10:20.516Z [31m[1merror[22m[39m: Hello again distributed logs
+2018-07-21T09:12:56.957Z [31m[1merror[22m[39m: Hello again distributed logs
+2018-07-21T09:13:00.609Z [31m[1merror[22m[39m: Hello again distributed logs
+[31m[1merror[22m[39m: Hello again distributed logs
+2018-07-21T09:15:47.494Z [41m[31m[1merror[22m[39m[49m: Hello again distributed logs
+2018-07-21T09:17:26.619Z [object Object]
+2018-07-21T09:22:54.137Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:22:57.734Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:27:16.438Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:34:41.187Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:37:50.339Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:37:51.224Z [31m[31m[1merror[22m[31m[39m: Hello again distributed logs
+2018-07-21T09:39:27.287Z [[31m[31m[1merror[22m[31m[39m]: Hello again distributed logs
+2018-07-21T09:42:56.065Z [[31m[31m[1merror[22m[31m[39m]: [31m[31m[1mHello again distributed logs[22m[31m[39m
+2018-07-21T09:48:53.848Z [[31m[31m[1merror[22m[31m[39m]: [31m[31m[1mHello again distributed logs[22m[31m[39m
+2018-07-21T09:50:28.223Z [[31m[31m[1merror[22m[31m[39m]: [31m[31m[1mHello again distributed logs[22m[31m[39m
+2018-07-21T09:51:56.196Z [[31m[31m[1merror[22m[31m[39m]: [31m[31m[1mHello again distributed logs[22m[31m[39m
+2018-07-21T09:56:04.880Z [error]: Hello again distributed logs
+2018-07-21T09:56:09.738Z [error]: Hello again distributed logs
+2018-07-21T10:00:03.394Z [error]: Hello again distributed logs
+2018-07-21T10:01:51.889Z [error]: Hello again distributed logs
+2018-07-21 15:40:44 [error]: Hello again distributed logs
+2018-07-21 16:00:21 [error]: Hello again distributed logs
+2018-07-21 17:09:07 [error]: uncaughtException: Cannot find module 'uuid/v1'
+Error: Cannot find module 'uuid/v1'
+    at Function.Module._resolveFilename (module.js:538:15)
+    at Function.Module._load (module.js:468:25)
+    at Module.require (module.js:587:17)
+    at require (internal/module.js:11:18)
+    at Object.<anonymous> (/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/server/code/mainbackend.js:4:16)
+    at Module._compile (module.js:643:30)
+    at Object.Module._extensions..js (module.js:654:10)
+    at Module.load (module.js:556:32)
+    at tryModuleLoad (module.js:499:12)
+    at Function.Module._load (module.js:491:3)
+    at Module.require (module.js:587:17)
+    at require (internal/module.js:11:18)
+    at Object.<anonymous> (/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/server/code/handlers.js:3:17)
+    at Module._compile (module.js:643:30)
+    at Object.Module._extensions..js (module.js:654:10)
+    at Module.load (module.js:556:32)

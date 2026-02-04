@@ -1,0 +1,26 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+.user-settings-page-body-bg-style{
+
+}
+.user-settings-page-body-style{
+  min-height: 100vh;
+  //padding-top: 45px;
+}
+
+.user-settings-page-controlp-wrapper{
+  background: lighten($c-bg-gradient1, 5%);
+  //height: 100%;
+  //width: 20vw;
+}
+
+.user-settings-page-options-wrapper{
+  //background: pink;
+  //min-height: 100%;
+  //width: 80vw;
+  //padding-top: 100px;
+}

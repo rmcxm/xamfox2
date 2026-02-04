@@ -1,0 +1,183 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+
+.user-profile-basic-data-quad{
+  //border: 1px solid white;
+  height: 27vh;
+  //width: 70vh;
+  overflow: hidden;
+
+}
+
+/*@media only screen and (max-height: 50vw) {
+  .user-profile-basic-data-quad{
+    height: 30vh;
+    width: 50vh;
+  }
+}
+
+@media only screen and (max-height: 100vw) {
+  .user-profile-basic-data-quad{
+    height: 10vw;
+    width: 30vw;
+  }
+}*/
+
+
+.br-profile-basic-data-name{
+  //height: 100%;
+  max-width: 100%;
+  //padding-left: 0.3vw;
+  //padding-right: 0.3vw;
+  //display: flex;
+  //flex-direction: row;
+  //justify-content: center;
+  //align-items: center;
+
+  font-size: 3vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 800;
+  overflow: auto;
+  //overflow-x: hidden;
+  //overflow-y: hidden;
+  //visibility: visible;
+  //padding-right: 17px;
+  //padding-left: 17px;
+}
+.br-profile-basic-data-name::-webkit-scrollbar{
+  display: none;
+  /*width: 0px;
+  background: transparent;
+  visibility: hidden;*/
+}
+.br-profile-basic-data-sex-country{
+  //height: 100%;
+  max-width: 100%;
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 250;
+
+}
+.br-profile-basic-data-title{
+  //height: 100%;
+  max-width: 100%;
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 400;
+}
+.br-profile-basic-data-edit-button{
+  //height: 100%;
+  max-width: 100%;
+  align-items: flex-end;
+  align-self: flex-end;
+  button{
+    height: 100%;
+    background: red;
+    box-shadow: transparent;
+    color: white;
+    border: transparent;
+    text-decoration: none;
+    font-size: 1.5vh;
+    font-family: Cantarell,Montserrat,sans-serif;
+    font-weight: 200;
+    &:hover {
+      color: white;
+    }
+  }
+}
+.br-profile-basic-data-name-edit{
+  width: 100%;
+  input[type=text]{
+    width: 100%;
+    border: transparent;
+    border-left: transparent;
+    border-right: transparent;
+    border-radius: 0px;
+    border-color: transparent;
+    background-color: transparent;
+    background: transparent;
+    box-shadow: transparent;
+    color: white;
+    font-size: 2vh;
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 300;
+    &::placeholder{
+      color: white;
+      font-size: 2vh;
+    }
+    &:hover{
+      &::placeholder{
+        font-size: 2vh;
+        color: white;
+        font-weight: 300;
+      }
+    }
+    &:focus{
+      outline: none;
+    }
+
+  }
+}
+.br-profile-basic-data-sex-edit{
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 300;
+  color: white;
+  label{
+
+  }
+  select{
+    height: 100%;
+    padding-left: 1vh;
+    margin-left: 1vh;
+    //background: transparent;
+    border: transparent;
+    font-size: 2vh;
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 300;
+    //-webkit-appearance:none;
+    /*text-decoration: none;*/
+    //color: white;
+    /*&:hover {
+      background: transparent;
+    }*/
+
+  }
+  /*select::-ms-expand {
+    display: none;
+  }*/
+  /*.select-selected {
+    background-color: transparent;
+  }
+    background-color: transparent;
+    .select-selected:after {
+  }
+  .select-selected.select-arrow-active:after {
+    background-color: transparent;
+  }*/
+}
+.br-profile-basic-data-save-button{
+  align-items: flex-end;
+  align-self: flex-end;
+  background: transparent;
+  button{
+    height: 100%;
+    margin-left: 0.5vh;
+    margin-right: 0.5vh;
+    background: red;
+    box-shadow: transparent;
+    color: white;
+    border: transparent;
+    text-decoration: none;
+    font-size: 2vh;
+    font-family: Cantarell,Montserrat,sans-serif;
+    font-weight: 200;
+    &:hover {
+      color: white;
+    }
+  }
+}

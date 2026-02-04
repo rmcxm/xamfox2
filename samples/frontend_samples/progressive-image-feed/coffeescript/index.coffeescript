@@ -1,0 +1,64 @@
+class ImageFeed
+  images: []
+  feedUrl: ''
+    
+  constructor: (feed) -> 
+    @feedUrl = feed
+  
+  parse: (callback) -> 
+    $.getJSON(@feedUrl).done (data) => 
+      @filterImages(data)
+      callback(@images)
+ 
+  filterImages: (data) ->
+    @images.push item.media.m for item in data.items
+    
+
+@Panels=
+  feedUrl: "http://api.flickr.com/services/feeds/photos_public.gne?tags=dayton+oh&lang=en-us&format=json&jsoncallback=?"
+  images: []
+  
+  init: -> 
+    @feed = new ImageFeed(@feedUrl)
+    @feed.parse ((images) => @loadImages(images))
+    @bind()
+  
+  loadImages: (images) ->
+    @images = images
+    @loadPanels()
+  
+  loadPanels: ->
+    for index in [1..100]
+      feedSrc = @images[Math.floor(Math.random() * @images.length)]
+      $(".panels").append """
+        <div class='panel' data-src='#{feedSrc}' >
+          <div class='flipper'>
+            <div class='front' />
+            <img class='back' />
+          </div>
+        </div>
+       """
+    @loadVisibleImages()
+  
+  loadVisibleImages: ->
+    for panel in $(".panels .panel")
+      $panel = $(panel)
+      do ($panel) =>
+        $img = $panel.find("img")
+        if @isOnScreen($panel)
+          src = $panel.data('src')
+          $img.attr('src', src).on 'load', => @flipPanel($panel)
+  
+  flipPanel: ($elem) -> $elem.toggleClass 'flip'
+  
+  isOnScreen: (elem) ->
+    docViewTop = $(window).scrollTop()
+    docViewBottom = docViewTop + $(window).height()
+    elemTop = $(elem).offset().top
+    elemBottom = elemTop + $(elem).height()
+    (elemBottom <= docViewBottom) and (elemTop >= docViewTop)
+  
+  bind: ->
+    $(window).scroll => @loadVisibleImages()
+    
+$ -> Panels.init()

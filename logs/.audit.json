@@ -1,0 +1,29 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 2
+    },
+    "auditLog": "/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/.audit.json",
+    "files": [
+        {
+            "date": 1565185242993,
+            "name": "/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/combined.2019-08-07",
+            "hash": "8dd3bcdf2179fe393fdd0d05737d50b0"
+        },
+        {
+            "date": 1565185243005,
+            "name": "/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/error.2019-08-07",
+            "hash": "0e38697ecae0b7776016d244e044f979"
+        },
+        {
+            "date": 1565296610825,
+            "name": "/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/combined.2019-08-09",
+            "hash": "1f7b10d99bf9269216c05c1c9fadb61b"
+        },
+        {
+            "date": 1565296610828,
+            "name": "/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/error.2019-08-09",
+            "hash": "fd09797a0a6635aaddfe03069a892fe6"
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+@import "./../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+//$c-footer-color: lighten(rgba($c-footer-gradient1-r, $c-footer-gradient1-g, $c-footer-gradient1-b, 1),0%);
+$c-footer-color: linear-gradient(180deg, rgba($c-bg-gradient2-r, $c-bg-gradient2-g, $c-bg-gradient2-b, 0.2) 0%, rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.2) 100%);;
+
+.brand-footer{
+  background: $c-footer-color;
+  //width: 101.15%;
+  width: 100%;
+  //position: fixed;
+  //overflow: hidden;
+  //margin-left: -7px;
+  //margin-right: -12px;
+  //padding-top: 10px;
+  //margin-top: 10px;
+  //margin-bottom: -8px; //solved footer bottom padding issue
+}
+
+.flex-grid-footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  //flex: 1 0 0;
+  //display: block;
+  //height: 200px;
+  //overflow: hidden;
+  //padding-top: 10px;
+  //padding-bottom: -10px;
+
+
+
+  //padding-left: 0;
+  //padding-right: -5px;
+  //min-height: 100%;
+  /*-webkit-flex-direction: row;
+  flex-direction: row;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;*/
+  //margin-right: -27px;
+
+}
+
+.flex-grid-footer .align-center{
+  text-align: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+
+}
+
+.content{
+//display: block;
+//margin: auto;
+//margin-top: 100px;
+//margin-bottom: 200px;
+//overflow: auto;
+//max-height: 100%;
+//display: -webkit-flex;
+font-family: Montserrat,sans-serif;
+font-size: 0.7em;
+font-weight: 400;
+color: $c-footer;
+padding-top: 5px;
+padding-left: 5px;
+width:100%;
+}
+
+.content a{
+  text-decoration:none;
+  color: $c-footer;
+  padding-right: 3px;
+  &:hover {
+    //font-size: 1.05em;
+    font-weight: 500;
+    //color: $c-bhagwa;
+  }
+}
+
+/*content a right {
+  text-decoration:none;
+  color: $c-font;
+  padding-right: 3px;
+  &:hover {
+    //font-size: 1.05em;
+    font-weight: 500;
+    //color: $c-bhagwa;
+  }
+
+}*/
+/*flex-grid-footer content link-z{
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  width: 50%;
+}*/
+.flex-grid-footer .content .link-s{
+  //height:10px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  justify-content: space-between;
+  //flex-wrap: wrap;
+  //width: 50%;
+}
+
+.flex-grid-footer .link-s .align-left{
+  text-align: left;
+  -webkit-align-items: left;
+  align-items: left;
+  -webkit-justify-content: left;
+  justify-content: left;
+
+}
+
+.flex-grid-footer .link-s .align-right{
+  text-align: right;
+  -webkit-align-items: right;
+  align-items: right;
+  -webkit-justify-content: right;
+  justify-content: right;
+  //margin-right: 5px;
+
+}

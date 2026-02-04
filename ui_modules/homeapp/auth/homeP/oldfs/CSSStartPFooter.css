@@ -1,0 +1,33 @@
+.grayFooter
+  padding: 0px
+  background-color: black
+  link-color: #F2F2F2
+  font-color: #F2F2F2
+  color: #F2F2F2
+  text-color: #F2F2F2
+  font-size: 0.8em
+  position: relative
+  top: -22px
+  .li
+    link-color: #F2F2F2
+    font-color: #F2F2F2
+    color: #F2F2F2
+    .a:hover
+      link-color: white
+      font-color: white
+      color: white
+
+.body
+  margin: 4px
+  min-height: 100%
+  display: grid
+  grid-template-rows: 1fr auto
+
+.wrapper
+  display: grid
+  grid-gap: 5px
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr) )
+  .box
+    border-radius: 5px
+    padding: 20px
+    font-size: 150%

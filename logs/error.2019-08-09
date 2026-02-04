@@ -1,0 +1,2 @@
+2019-08-09 02:07:00 [error]: brGetUserProfileImage(): reqId: 45d3f480-ba1c-11e9-9ed2-fd06191f9be6, UID: "RnYZCZ8csYabtqTiP" profileImagePath: /run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/server/data/user/users/RnYZCZ8csYabtqTiP/profile/img/profileImage.jpgfile not found!
+2019-08-09 02:07:00 [error]: Req Id: 45d3f480-ba1c-11e9-9ed2-fd06191f9be6 brSend404Sync() exeption msg:""

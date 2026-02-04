@@ -1,0 +1,190 @@
+@import "./../../../node_modules/compass-mixins/lib/compass/css3";
+//@import "./themes/default.scss";
+//@import "./themes/dark.scss";
+
+* {
+  -webkit-box-sizing: auto;
+          box-sizing: auto;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+//********************************************************VARIABLES
+$c-bhagwa: #E13D1A;  //main hover color
+$c-placeholder: #FFFFFF;
+$c-font: #FFFFFF;
+$c-footer: #EEEEEE;
+$c-bhagwa-r: 225;
+$c-bhagwa-g: 61;
+$c-bhagwa-b: 26;
+$c-alert-message: #CDE8FC;
+$c-alert-error: #FAB798;
+$link-color: #FFFFFF;///Used in navbar
+$link-hover: $c-bhagwa;
+//background gradient theme 1 - blueish top left to yellowish bottom right (like webos)
+//top left
+$c-bg-gradient1-r: 0;
+$c-bg-gradient1-g: 70;
+$c-bg-gradient1-b: 106;
+//bottom - this or r-150
+$c-bg-gradient2-r: 150;
+$c-bg-gradient2-r: 213;
+$c-bg-gradient2-g: 210;
+$c-bg-gradient2-b: 160;
+//blue top pink bottom
+/*$c-bg-gradient1-r: 0;
+$c-bg-gradient1-g: 90;
+$c-bg-gradient1-b: 120;
+$c-bg-gradient2-r: 90;
+$c-bg-gradient2-g: 90;
+$c-bg-gradient2-b: 120;*/
+//solid themes
+//blue
+$c-bg-gradient1-r: 1;
+$c-bg-gradient1-g: 166;
+$c-bg-gradient1-b: 243;
+//blue2
+$c-bg-gradient1-r: 3;
+$c-bg-gradient1-g: 193;
+$c-bg-gradient1-b: 254;
+$c-bg-gradient1: rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 1);
+//plain
+/*$c-bg-gradient1-r: 241;
+$c-bg-gradient1-g: 245;
+$c-bg-gradient1-b: 246;
+$c-bg-gradient2-r: $c-bg-gradient1-r;
+$c-bg-gradient2-g: $c-bg-gradient1-g;
+$c-bg-gradient2-b: $c-bg-gradient1-b;*/
+
+//$c-nav-r: ($c-bg-gradient1-r)+($c-bg-gradient2-r)/2;
+//Nav Bar
+$c-nav-r: $c-bg-gradient1-r;
+$c-nav-g: $c-bg-gradient1-g;
+$c-nav-b: $c-bg-gradient1-b;
+//dark nav
+$c-nav-r: 5;
+$c-nav-g: 24;
+$c-nav-b: 33;
+//light nav
+$c-nav-r: 3;
+$c-nav-g: 193;
+$c-nav-b: 254;
+//dark Footer
+$c-footer-gradient1-r: 5;
+$c-footer-gradient1-g: 24;
+$c-footer-gradient1-b: 33;
+//light footer
+$c-footer-gradient1-r: 241;
+$c-footer-gradient1-g: 245;
+$c-footer-gradient1-b: 246;
+
+$c-footer-gradient1-r: 3;
+$c-footer-gradient1-g: 193;
+$c-footer-gradient1-b: 254;
+//common font color
+$c-common-font: black;
+
+$c-cntxt-menu-font-size: 0.7em;
+$cntxt-menu-font-weight: 200;
+//$cntxt-menu-font-weight-hover: 600;
+$cntxt-menu-font-family: Cantarell,Montserrat,sans-serif;
+html{
+  background: linear-gradient(161deg, rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 1) 0%, rgba($c-bg-gradient2-r, $c-bg-gradient2-g, $c-bg-gradient2-b, 1) 100%);
+  background-repeat: repeat;
+  height: 100%;
+  //min-width: 100vw;
+  //overflow: hidden;
+}
+
+body{
+  overflow: auto;
+  background: linear-gradient(161deg, rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 1) 0%, rgba($c-bg-gradient2-r, $c-bg-gradient2-g, $c-bg-gradient2-b, 1) 100%);
+  background-repeat: no-repeat;
+  //height: 100%;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  margin-right: 0px;
+}
+
+a{
+  //color: white;
+}
+
+.common-flex-top{
+  display: -webkit-flex;
+  display: flex;
+}
+.common-flex-row{
+  -webkit-flex-direction: row;
+  flex-direction: row;
+}
+.common-flex-column{
+  -webkit-flex-direction: column;
+  flex-direction: column;
+}
+.common-flex-right{
+  -webkit-align-items: right;
+  align-items: right;
+  -webkit-justify-content: right;
+  justify-content: right;
+  text-align: right;
+}
+.common-flex-left{ //issue of alignment with input box
+  -webkit-align-items: center;
+  align-items: center;
+  align-self: center;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+.common-flex-left-upper{
+  -webkit-align-items: flex-start;
+  align-items: flex-start;
+  align-self: flex-start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+.common-flex-left-bottom{
+  -webkit-align-items: flex-end;
+  align-items: flex-end;
+  align-self: flex-end;
+}
+
+.common-flex-center{
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  text-align: center;
+}
+.common-flex-aligned-item{
+  //margin-left: 8px;
+  /*actual piece of code below that solved horizontal alignment issue - START*/
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  /*actual piece of code below that solved horizontal alignment issue - END*/
+}
+.common-alert-message {
+  width: 25rem;
+  margin-left: 8px;
+  margin-top: 8px;
+  font-family: Montserrat,sans-serif;
+  color: $c-alert-message;
+  font-size: 0.9em;
+  font-weight: 350;
+  background: darken(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.15),20%);
+  box-shadow: 0px 0px 8px lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.15), 50%);
+}
+.common-alert-error {
+  width: 25rem;
+  margin-left: 8px;
+  margin-top: 8px;
+  font-family: Montserrat,sans-serif;
+  background: darken(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.15),20%);
+  box-shadow: 0px 0px 8px lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.15), 50%);
+  color: $c-alert-error;
+  font-size: 0.9em;
+  font-weight: 350;
+}

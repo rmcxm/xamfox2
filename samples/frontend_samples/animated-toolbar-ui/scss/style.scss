@@ -1,0 +1,59 @@
+$blue: #0D47A1;
+body {background: darken($blue, 25%);}
+.wrap {
+	margin: 0 auto; 
+	text-align: center;
+}
+.menu {
+  display: inline-flex; 
+  margin-top: 150px;
+}
+ul { 
+  margin: 0; 
+  padding: 0; 
+  display: flex;
+}
+li { 
+	width: 64px;
+	height: 64px;
+	color: #fff;
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	visibility: visible;
+	transition: all 0.3s ease;
+	& svg { align-self: center; }
+	@for $i from 1 through 4 {
+		&:nth-child(#{$i}){
+			background-color: lighten($blue, $i * 5%);
+		}
+	}			
+}
+
+.menu-btn {
+	background-color: white;
+	color: rgb(2, 142, 246);
+	width: 64px;
+	height: 64px;
+	border: none;
+	z-index: 1;
+	outline: none;
+	transition: all 0.2s ease;
+	& svg {
+		fill: lighten( $blue, 10%);
+		transform: rotate(45deg);
+	}
+}
+.close .menu-btn {
+	border-radius: 50%;
+	transform: rotate(45deg);
+}
+.menu.close li {	
+	border-radius: 50%;
+	visibility: hidden;
+	@for $i from 1 through 4 {
+		&:nth-child(#{$i}) {
+			transform: translateX(100% * ( (4 + 1) - $i) );
+		}	
+	}
+}

@@ -1,0 +1,149 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+
+.user-profile-details-quadrant{
+
+  min-height: 100vh;
+  //width: 200px;
+  overflow: auto;
+  //max-width: 100%;
+  //padding-left: 15px;
+  //border: 0.1px solid lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 1), 50%);
+  //border-radius: 5px;
+  //box-shadow: 0px 0px 2px 2px lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.95),10%);
+  //border-top: 7px solid lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.75),100%);
+  //border-bottom: 0.5px solid lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.75),100%);
+  //border-left: 0.5px solid lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.75),100%);
+  //border-right: 0.5px solid lighten(rgba($c-bg-gradient1-r, $c-bg-gradient1-g, $c-bg-gradient1-b, 0.75),100%);
+  //background: red;
+  button{
+    //height: 100%;
+    margin-left: 0.5vh;
+    margin-right: 0.5vh;
+    background: red;
+    box-shadow: transparent;
+    color: white;
+    border: transparent;
+    text-decoration: none;
+    font-size: 2vh;
+    font-family: Cantarell,Montserrat,sans-serif;
+    font-weight: 200;
+    &:hover {
+      color: white;
+    }
+  }
+}
+.br-profile-details-header{
+  align-items: flex-start;
+  align-self: flex-start;
+  width: 100%;
+  button{
+    height: 100%;
+  }
+}
+.br-profile-details-career{
+  width: 100%;
+  color: white;
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 400;
+  h1{
+    height: 100%;
+    //margin-top: 0;
+    margin-bottom: 0;
+  }
+  a{
+    color: white;
+  }
+}
+.br-profile-details-career-elem{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-self: flex-start;
+  //overflow: scroll;
+  width: 100%;
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 400;
+
+  input[type=text]{
+    font-size: 3vh;
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 400;
+    resize:both;
+    width: 60%;
+    background: transparent;
+    border: transparent;
+    text-decoration: none;
+    outline: none;
+  }
+  input[type=date]{
+    font-size: 2vh;
+    background: transparent;
+    border: transparent;
+    text-decoration: none;
+    outline: none;
+  }
+  textarea{
+    font-size: 2vh;
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 400;
+    background: transparent;
+    border: transparent;
+    text-decoration: none;
+    outline: none;
+  }
+}
+.br-profile-details-career-elem-label{
+  display: flex;
+  flex-direction: row;
+  font-size: 2vh;
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 400;
+}
+.br-profile-details-edit{
+  align-items: flex-end;
+  align-self: flex-end;
+  background: transparent;
+  font-size: 1vh;
+  button{
+    //margin-left: 0.5vh;
+    //margin-right: 0.5vh;
+    background: red;
+    box-shadow: transparent;
+    color: white;
+    border: transparent;
+    text-decoration: none;
+    font-size: 2vh;
+    font-family: Cantarell,Montserrat,sans-serif;
+    font-weight: 200;
+    &:hover {
+      color: white;
+    }
+  }
+}
+.br-profile-details-summary{
+  font-family: Montserrat,Cantarell,sans-serif;
+  font-weight: 400;
+  font-size: 2vh;
+  textarea{
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 400;
+    font-size: 2vh;
+    background: transparent;
+    border: transparent;
+    text-decoration: none;
+    outline: none;
+  }
+  h1{
+    height: 100%;
+    //margin-top: 0;
+    margin-bottom: 0;
+  }
+}

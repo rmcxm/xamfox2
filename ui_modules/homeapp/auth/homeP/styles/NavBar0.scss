@@ -1,0 +1,684 @@
+@import "./../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../common/styles/common.scss";
+
+/** {
+  -webkit-box-sizing: auto;
+          box-sizing: auto;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}*/
+/*********************
+VARIABLES
+**********************/
+$link-vertical-padding: 0px;      //Controls Menu top & bottom padding
+$link-horizontal-padding: 5px;    //Contols Menu left & right padding
+
+$nav-menu-font-size: 12px;
+$nav-menu-font-weight: 350;
+$nav-menu-font-family: Montserrat,Cantarell,sans-serif ;
+$nav-menu-font-weight-hover: 800;
+$nav-menu-font-weight-active: 800;
+
+/*********************
+NAVIGATION STYLES
+**********************/
+nav{
+  //display: block;
+  top: 0;
+  position: fixed;
+  width: 100%;
+  //display: -webkit-box;
+  //display: -ms-flexbox;
+  display: flex;
+
+  height: 39px;
+  /*background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);*/
+  background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),0%);
+  //box-shadow: 0px 0px 8px 2px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%);
+  //margin-top: -8px;
+  //padding-top: 7px;
+  //border-top: 2px solid yellow;
+  //border-bottom: 2px solid yellow;
+  //margin-left: -7px;
+  //margin-bottom: 0px;
+  //z-index: 1;
+  ul{
+    li{
+      ul{
+        li{
+          //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+          background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%);
+          //box-shadow:0px 4px 4px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+          /*background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);*/
+          //background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),0%);
+          //box-shadow: 0px 0px 8px 2px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%);
+        }
+      }
+    }
+  }
+}
+/*
+.nav-processing-common-anim-fast {
+  //-webkit-animation: shine;
+	animation: shine;
+  animation-iteration-count: infinite;
+  //animation-direction: alternate;
+  //animation-timing-function: ease-in-out;
+  //animation-fill-mode: forwards;
+  animation-duration: 0.5s;
+}
+
+@keyframes shine {
+  0% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  10% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 45%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 55%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  20% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 43%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 57%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  30% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 42%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 58%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  40% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 41%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 59%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  50% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 40%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 60%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  60% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 41%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 59%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  70% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 42%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 58%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  80% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 43%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 57%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  90% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 45%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 55%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  100% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+	}
+}
+
+@-webkit-keyframes shine {
+  0% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  10% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 45%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 55%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  20% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 43%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 57%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  30% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 42%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 58%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  40% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 41%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 59%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  50% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 40%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 60%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  60% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 41%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 59%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  70% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 42%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 58%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  80% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 43%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 57%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  90% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 45%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 55%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  }
+  100% {
+    background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+	}
+}*/
+
+/*.main-nav-scrolled-bghard {
+  //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+  //box-shadow:0px 4px 4px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+  //background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+  //background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%);
+  //background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),0%);
+  //box-shadow: 0px 0px 8px 2px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%);
+  ul{
+    li{
+      ul{
+        li{
+          //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+          background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%);
+          //box-shadow:0px 4px 4px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),21%);
+          background: linear-gradient(90deg, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 0%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 47%, darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%) 53%, lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 10%) 100%);
+          //background: lighten(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),0%);
+          //box-shadow: 0px 0px 8px 2px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1), 5%);
+        }
+      }
+    }
+  }
+}*/
+
+.navright {
+  width: 48%;//earlier was 50%,before adding extra nav
+  height: inherit;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  //background: black;
+  //background: linear-gradient(90deg, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 0%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 47%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 49%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 51%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 53%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 100%);
+  //box-shadow:0px 2px 0px rgba($c-nav-r,$c-nav-g,$c-nav-b,.25);
+  //float: right;
+  //-webkit-box-pack: right;
+  //-ms-flex-pack: right;
+  //justify-content: flex-start;
+  //align-items: flex-start;
+  //align-self: center;
+  //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 0.15),10%);
+  margin-right: 1vw;
+  //margin-top: -26px;
+  //z-index: 1;
+
+
+}
+
+.navleft {
+  //padding-left: 0px;
+  width:48%;
+  height: inherit;
+  //height: 35px;
+  //background: linear-gradient(to bottom, $menu-background 0%, $menu-background 100% 100%);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  //-webkit-flex-direction: row;
+  //flex-direction: row;
+  //z-index: 1;
+  //background: black;
+  //background: linear-gradient(90deg, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 0%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 47%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 49%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 51%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 53%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 100%);
+  //float: left;
+  //-webkit-box-pack: left;
+  //-ms-flex-pack: left;
+  //align-self: left;
+  //justify-content: flex-start;
+  //align-items: flex-start;
+  //box-shadow:0px 2px 0px rgba($c-nav-r,$c-nav-g,$c-nav-b,.25);
+  margin-left: 1vw;
+  //margin-top: -26px;
+  //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 0.15),10%);
+
+}
+
+.navcenter {
+  width: 4%;//earlier was 0
+  height: inherit;
+  z-index: 1;
+  //background: linear-gradient(to bottom, $menu-background 0%, $menu-background 100% 100%);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  //background: black;
+  //background: linear-gradient(90deg, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 0%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 47%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 49%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 1) 51%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.2) 53%, rgba($nav-gradient-r, $nav-gradient-g, $nav-gradient-b, 0.1) 100%);
+  float: center;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  align-self: center;
+  align-items: center;
+
+  //box-shadow:0px 2px 0px rgba($c-nav-r,$c-nav-g,$c-nav-b,.25);
+  //margin-right: -7px;
+  //margin-top: -18px;
+  //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 0.15),10%);
+
+}
+
+.navright ul {
+  width: 100%;
+  //margin:0;
+  //list-style:none;
+  height: inherit;
+  //float: right;
+  //display: -webkit-flex;
+  //display: flex;
+  //-webkit-flex-direction: row;
+  //flex-direction: row;
+  //-webkit-justify-content: flex-end;
+  //justify-content: flex-start;
+  //align-items: right;
+  //align-self: flex-start;
+
+  //flex: 1 0 0; //=2 0 0 resolved right align issue in chrome which was not observed in firefox
+  //align-self: flex-end;
+  margin-top: 0px;
+  padding-left: 0px;
+  //top: -5px;
+  //height: inherit;
+  //@include transition-duration(3s);
+  //@include breakpoint(715) {
+	//margin:0;
+  //padding:0;
+  //position: relative;
+	//box-shadow:0px 1px 3px rgba(0,0,0,.7);
+	// z-index:15;
+  //}
+
+  li {
+    //position: relative;
+    //padding-top: 0px;
+    //padding-left: auto;
+    //left: auto;
+
+    float: right;
+    //display: -webkit-flex;
+    display: flex;
+    //-webkit-flex-direction: row;
+    flex-direction: row;
+    //-webkit-justify-content: flex-end;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+    //height: 30px;
+    //margin-top: -5px;
+
+    //-webkit-flex-direction: row;
+    //flex-direction: row;
+    //-webkit-justify-content: center;
+    //justify-content: center;
+    //align-items: center;
+    //align-self: center;
+    height: inherit;
+
+    @include transition-duration(3s);
+    //text-align: left;
+    //z-index:1;
+    font-family: $nav-menu-font-family;
+    font-size: $nav-menu-font-size;
+    font-weight: $nav-menu-font-weight;
+    color: $link-color;
+
+    //display: inline;
+
+    a {
+      height: inherit;
+      display: flex;
+      -webkit-flex-direction: row;
+      flex-direction: row;
+      -webkit-justify-content: center;
+      justify-content: center;
+      align-items: center;
+      align-self: center;
+      //height: inherit;
+      //position: relative;
+      //display:flex;
+      //flex: 1 0 0;
+      //margin-top: 0px;
+      //padding: $link-vertical-padding $link-horizontal-padding;
+      padding-left: $link-horizontal-padding;
+      padding-right: $link-horizontal-padding;
+      color: $link-color;
+      //text-align:center;
+      text-decoration:none;
+      //border-right:1px solid darken($menu-background,10%);
+      //text-shadow:2px 2px 2px rgba(100,100,100,.8); //greyish
+      @include transition-duration(0.1s);
+
+      &:hover {
+        box-shadow: 0px 2px 0px 0px lighten($link-hover,10%);
+        
+        border:transparent;
+        border-box: transparent;
+        font-weight: $nav-menu-font-weight-hover;
+        svg{
+              fill: $link-hover;
+              filter: drop-shadow(0px 0px 2px $link-hover);
+            }
+        @include transition-duration(0.2s);
+      }
+      svg{
+          fill: $link-color;
+      }
+      &:active {
+        //box-shadow: 0px 11px 10px -6px lighten($link-hover,10%);
+        //color:$link-hover;
+        border:transparent;
+        border-box: transparent;
+        font-weight: $nav-menu-font-weight-active;
+        @include transition-duration(0.2s);
+      }
+
+      
+
+    }
+
+    /******************
+    SUBNAV
+    ******************/
+
+    &:hover ul {
+      display: inline-block;
+      //@include transition-duration(3s);
+      visibility: visible;
+      //padding-right: 0px;
+      opacity: 1;
+      animation: fade 1s;
+      //transition-delay: 1000ms;
+      animation-timing-function: ease-out;
+      box-shadow: none;
+    }
+    @keyframes fade {
+      0% {
+          opacity: 0;
+      }
+
+      100% {
+          opacity: 1;
+      }
+    }
+
+    ul {
+      display: none;
+      height: auto;
+      width: 80px;
+      //padding-right: 220px;
+      list-style:none;
+      font-size: $nav-menu-font-size;
+      font-weight: $nav-menu-font-weight;
+      position: absolute;
+      top: 90%;
+      //left: 94%;
+      right: 10px;
+      //z-index: 99;
+      @include transition-duration(3s);box-shadow: none;
+      //text-align: center;
+      //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),10%);
+      li {
+        height: 30px;
+        width: inherit;
+        margin-top: 2px;
+        //width: auto;
+        display: block;
+        text-align: center;
+        box-shadow: none;
+        a {
+          //text-align: center;
+
+          box-shadow: none;
+          &:hover {
+            //box-shadow: none;
+            svg{
+                  fill: $link-hover;
+                  filter: drop-shadow(0px 0px 2px $link-hover);
+                }
+            @include transition-duration(0.3s);
+          }
+          svg{
+                fill: $link-color;
+              }
+        }
+
+      &:hover {
+          //box-shadow: none;
+          @include transition-duration(0.3s);
+        }
+      }
+    &:hover {
+        //box-shadow: none;
+        @include transition-duration(0.3s);
+      }
+    }
+  }
+}
+
+.navleft ul {
+  width: 100%;
+  //list-style:none;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  //flex: 1 0 0; //=2 0 0 resolved right align issue in chrome which was not observed in firefox
+  align-self: flex-start;
+  padding-left: 0px;
+  margin-top: 0px;
+  //margin-left: -40px;
+  height: inherit;
+
+  li {
+    //margin-top: 0px;
+    display: flex;
+    //float:left;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    //position:relative;
+    //z-index:1;
+    //margin-left: -35px;
+    height: inherit;
+    //height: 35px;
+
+    font-family: $nav-menu-font-family;
+    //font-family: sans-serif;
+    font-size: $nav-menu-font-size;
+    font-weight: $nav-menu-font-weight;
+    color:$link-color;
+
+    a {
+      //margin-top: 0px;
+      height: inherit;
+      //height: 35px;
+      //display:block;
+      display: flex;
+      //float:left;
+      -webkit-flex-direction: row;
+      flex-direction: row;
+      -webkit-justify-content: center;
+      justify-content: center;
+      align-items: center;
+      align-self: center;
+      //padding: $link-vertical-padding $link-horizontal-padding;
+      padding-left: $link-horizontal-padding;
+      padding-right: $link-horizontal-padding;
+      text-align:center;
+      //color:inherit;
+      color: $link-color;
+      text-decoration:none;
+      //border-right:1px solid darken($menu-background,10%);
+      //text-shadow:2px 2px 2px rgba(100,100,100,.8); //greyish
+      //@include transition-duration(0.1s);
+
+      &:hover {
+        box-shadow: 0px 2px 0px 0px lighten($link-hover,10%);
+        //color:$link-hover;
+        font-weight: $nav-menu-font-weight-hover;
+        border:transparent;
+        border-box: transparent;
+        svg{
+              fill: $link-hover;
+              filter: drop-shadow(0px 0px 2px $link-hover);
+            }
+        @include transition-duration(0.2s);
+      }
+      svg{
+            fill: $link-color;
+          }
+
+
+    }
+
+
+    /******************
+    SUBNAV
+    ******************/
+
+  }
+}
+
+.navcenter ul {
+  //list-style:none;
+  //display: -webkit-flex;
+  //display: flex;
+  //-webkit-flex-direction: row;
+  //flex-direction: row;
+  //-webkit-justify-content: flex-start;
+  //justify-content: flex-start;
+  //flex: 1 0 0; //=2 0 0 resolved right align issue in chrome which was not observed in firefox
+  //align-self: flex-end;
+  //margin-top: 0px;
+  //margin-left: -40px;
+  //height: inherit;
+  align-items: center;
+  align-self: center;
+  padding-left: 0px;
+  //display:block;
+  //float:center;
+  //text-align: center;
+
+  a{
+    //width: 60px;
+    //height: 30px;
+    //-webkit-justify-content: center;
+    //justify-content: center;
+    align-items: center;
+    align-self: center;
+    //padding: 0px 0px 0px 0px;
+    img{
+      //padding: 0px 0px 0px 0px;
+      //align-self: center;
+    }
+  }
+
+/*    li {
+      //float:right;
+      //position:relative;
+      //z-index:1;
+      //font-family: $nav-menu-font-family;
+      //font-family: sans-serif;
+      //font-size: $nav-menu-font-size;
+      //font-weight: $nav-menu-font-weight;
+      //color:$link-color;
+
+      a {
+        //width: 60px;
+        //height: 30px;
+        //display: -webkit-flex;
+        //display: flex;
+        //-webkit-flex-direction: row;
+        //flex-direction: row;
+        //-webkit-justify-content: center;
+        //justify-content: center;
+        //align-items: center;
+        //align-self: center;
+        //float: center;
+        //padding: $link-vertical-padding $link-horizontal-padding;
+        //text-align:center;
+      }}*/
+}
+
+.menu-icon-img{
+  svg{
+    fill: $link-color;
+  }
+  &:hover {
+    svg{
+      fill: $link-hover;
+      filter: drop-shadow(0px 0px 4px $link-hover);
+    }
+  }
+}
+
+.li-brand-nav-search-box{
+  width: 50%;
+}
+
+
+.brand-nav-search-box {
+  width: 100%;
+  margin-top: -4px;
+  padding-left: $link-horizontal-padding;
+  padding-right: $link-horizontal-padding;
+  height: 18px;
+  border: transparent;
+  //border-left: transparent;
+  //border-right: transparent;
+  border-radius: 0px;
+  //border-color: transparent;
+  background-color: transparent;
+  background: transparent;
+  //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 0.07),10%);
+  box-shadow: transparent;
+  //box-shadow: 2px 2px 2px darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 0.15),10%);
+  color: $c-font;
+
+  font-family: Montserrat,sans-serif;
+  font-size: 0.9em;
+  font-weight: 350;
+  @include transition-duration(0.3s);
+
+  &::placeholder{
+    color: $c-placeholder;
+    font-size: 0.7em;
+    border: transparent;
+    box-shadow: transparent;
+  }
+  &:hover{
+    &::placeholder{
+      font-size: 1.1em;
+      color: $c-placeholder;
+      font-weight: 400;
+      border: transparent;
+      box-shadow: transparent;
+    }
+    border: transparent;
+    box-shadow: transparent;
+  }
+  &:focus{
+    //background: darken(rgba($c-nav-r, $c-nav-g, $c-nav-b, 1),10%);
+    //box-shadow: 0px 0px 10px 0px lighten(rgba(255, 255, 255, 0.45),10%);
+    //margin-top: 0px;
+    height: 110%;
+    font-size: 1.2em;
+    color: $c-placeholder;
+    font-weight: 400;
+    border: transparent;
+    box-shadow: transparent;
+    outline: none;
+  }
+
+}
+
+/*
+input[type="search"]{
+  border: transparent;
+  box-shadow: transparent;
+  &:focus{
+    border: transparent;
+    box-shadow: transparent;
+  }
+}
+*/
+
+.navlinkActive{
+  a{
+    display: block;
+    //color:$link-hover;
+    box-shadow: 0px 2px 0px 0px lighten($link-hover,10%);
+    font-weight: $nav-menu-font-weight-active;
+    &:active{
+    }
+    &:hover{
+      font-weight: $nav-menu-font-weight-active;
+    }
+  }
+}

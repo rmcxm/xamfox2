@@ -1,0 +1,6 @@
+2018-10-20 05:22:26 [error]: Req Id: 084bf300-d3fa-11e8-a5b6-33e6b4651b86 brSend400Sync() exeption msg:""
+2018-10-20 05:22:27 [error]: uncaughtException: ENOENT: no such file or directory, open '/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/error.2018-10-17'
+Error: ENOENT: no such file or directory, open '/run/media/rishabh/NewVolume/Repo/Projects/web/bargaraelen/logs/error.2018-10-17'
+2018-10-20 09:19:45 [error]: Unhandled Req Url: /account Unhandled Req Method:GET Unhandled Req Body:{}
+2018-10-20 09:19:45 [error]: Unhandled Req Url: /account Unhandled Req Method:GET Unhandled Req Body:{}
+2018-10-20 09:21:46 [error]: Unhandled Req Url: /account Unhandled Req Method:GET Unhandled Req Body:{}

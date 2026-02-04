@@ -1,0 +1,52 @@
+body {
+  background: #1A1C1E;
+  color: #ECF0F1;
+  text-align: center;
+}
+
+#message {
+  font-size: 2em;
+}
+
+#rightClickMenu {
+  text-align: left;
+  position: absolute;
+  outline: #8A8A8A solid 4px;
+  width: 220px;
+  height: 239px;
+  background: #2f3338;
+  font-family: 'Lato', sans-serif;
+}
+
+#rightClickMenu ul {
+  position: relative;
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+#rightClickMenu li {
+  position: relative;
+  padding: calc(200px / 15) 10px;
+  border-bottom: #8A8A8A solid 4px;
+  width: calc(100% - 20px);
+}
+#rightClickMenu li:nth-of-type(1):hover {
+  background: #2980B9;
+}
+#rightClickMenu li:nth-of-type(2):hover {
+  background: #C0392B;
+}
+#rightClickMenu li:nth-of-type(3):hover {
+  background: #27AE60;
+}
+#rightClickMenu li:nth-of-type(4):hover {
+  background: #F39C12;
+}
+#rightClickMenu li:nth-of-type(5):hover {
+  background: #8E44AD;
+}
+
+#rightClickMenu li:last-of-type {
+  border: none;
+}

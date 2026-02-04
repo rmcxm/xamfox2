@@ -1,0 +1,14 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+
+.br-progress-bar-line{
+  //border-bottom: 5px solid black;
+  background: #D30D0D;
+}
+.br-progress-bar-line-meter{
+  border-bottom: 5px solid green;
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="UTF-8">
+  <title>LaTeX/MathJax Live Editor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+
+  
+      <link rel="stylesheet" href="css/style.css">
+
+  
+</head>
+
+<body>
+
+  
+<button class="MathJaxUpdate">MathJaxUpdate</button>
+<div class="landing-page">
+  <h1 class="title">$\LaTeX$/MathJax Live Editor</h1>
+  <p>Create your own expressions in LaTeX very easiliy.</p>
+  <h2 class="subtitle">Quick Guide</h2>
+  <p>In order to write mathematical expessions please choose them from table below, however for common expressions scuh as +, -, *, /, ^, thet will be automatically converted.</p>
+  <p>In order to provide input box just click on an a box and do not enter any value to it.</p><small>Choose mathematical expression by clicking them.</small>
+</div>
+<hr/>
+<div class="toolbar container">
+  <div class="dropdown">
+    <input class="dropdown-toggle" type="text"/>
+    <div class="dropdown-text">Trigonometry</div>
+    <ul class="dropdown-content">
+      <li>
+        <button id="sin">$\sin\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="cos">$\cos\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="tan">$\tan\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="cot">$\cot\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="csc">$\csc\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="sec">$\sec\FormInput{}$</button>
+      </li>
+    </ul>
+  </div>
+  <div class="dropdown">
+    <input class="dropdown-toggle" type="text"/>
+    <div class="dropdown-text">Other</div>
+    <ul class="dropdown-content">
+      <li>
+        <button id="sum">$\sum^\FormInput{}_\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="prod">$\prod^\FormInput{}_\FormInput{}$</button>
+      </li>
+    </ul>
+  </div>
+  <div class="dropdown">
+    <input class="dropdown-toggle" type="text"/>
+    <div class="dropdown-text">Templates</div>
+    <ul class="dropdown-content">
+      <li>
+        <button id="vertical-multiplication">$\sum^\FormInput{}_\FormInput{}$</button>
+      </li>
+      <li>
+        <button id="prod">$\prod^\FormInput{}_\FormInput{}$</button>
+      </li>
+    </ul>
+  </div>
+</div>
+<div class="container">
+  <div class="box" id="choose"><strong>Fast Usage</strong><br/><small>Choose mathematical expressions by clicking them</small>
+    <div class="flex">
+      <div class="col">
+        <div class="row">
+          <button id="add">$+$</button>
+          <button id="subtract">$-$</button>
+          <button id="multiply">$\cdot$</button>
+          <button id="divide">$\div$</button>
+          <button id="equal">$=$</button>
+        </div>
+        <div class="row">
+          <button id="greater">$>$</button>
+          <button id="less">$<$</button>
+          <button id="greater-weak">$\ge$</button>
+          <button id="less-weak">$\le$</button>
+        </div>
+      </div>
+      <div class="column">
+        <button id="number">$\FormInput{}$</button>
+        <button id="fraction">$\frac{\FormInput{}}{\FormInput{}}$</button>
+        <button id="exponent">$\FormInput{}^{\FormInput{}}$</button>
+      </div>
+    </div>
+  </div>
+  <div class="flex">
+    <div class="box" id="input" contenteditable="">$$\cot{\FormInput{id}}$$</div>
+    <div class="box" id="output"><small>Here will appear your ouput.</small></div>
+  </div>
+  <div class="box" id="latex"><small>And here you can find your code in $\LaTeX$.</small></div>
+</div>
+  <script src='https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.0.0-beta1/jquery.min.js'></script>
+<script src='https://codepen.io/MaciejCaputa/pen/EmMooZ.js'></script>
+
+  
+
+    <script  src="js/index.js"></script>
+
+
+
+
+</body>
+
+</html>

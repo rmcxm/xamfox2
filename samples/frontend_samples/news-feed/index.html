@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="UTF-8">
+  <title>News Feed</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+  
+  <link rel='stylesheet prefetch' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css'>
+
+  
+  
+</head>
+
+<body>
+
+  
+<!-- -- Navbar/Toolbar ---->
+<navbar class="nav text-center slide-down" id="menu">
+  <div class="container" id="menu-flex">
+    <!-- filter form-->
+    <div class="col-xs-8 col-sm-7 col-md-6 text-left" id="filters">
+      <input class="input-lg" id="filter-by" placeholder="@user #tag location"/>
+      <div class="btn-group-vertical" id="order-criterias">
+        <button class="btn btn-xs order order-selected">date</button>
+        <button class="btn btn-xs order">stars</button>
+      </div>
+    </div>
+    <!-- Logo--><a class="btn text-center large" id="logo">
+      <h1 id="logo-name">Feed</h1><img id="logo-img" src="https://scontent.ffln1-1.fna.fbcdn.net/v/t1.0-9/21317839_10154612601002581_8258726979186482450_n.jpg?oh=76d1c04ce902c51a9569350d5fd33f35&amp;oe=5A56EADE"/></a>
+  </div>
+</navbar>
+<!-- -- Timeline ---->
+<div class="container text-center" id="main-container">
+  <div class="col-xs-12 col-sm-10 col-sm-offset-1 col-md-8 col-md-offset-2">
+    <div id="timeline-header"></div>
+    <div id="timeline"></div><a class="btn style slide-down" id="go-back-up"><i class="fa fa-arrow-up fa-3x"></i>
+      <p>back to top</p></a>
+  </div>
+</div>
+<footer class="text-center" id="footer">
+  <p>@warkentien2</p>
+</footer>
+<!-- -- Templates ---->
+<!-- post template-->
+<script type="text/template" data-template="postTemplate">
+  <div class="media border-bottom"><a class="media-left" href="#"><img class="media-object avatar user" src="{{post.user.picture}}" alt="{{post.user.username}}"/></a>
+    <div class="media-body text-left">
+      <h4 class="media-heading inline"><a class="style user">@{{post.user.username}}</a></h4>
+      <h5 class="inline"> <span class="location">&nbsp;{{post.user.location}}</span><span>&nbsp;- {{post.date}}</span></h5>
+      <h3 class="content">{{post.content}}</h3><a class="btn btn-sm style like"><i class="fa fa-thumbs-o-up"></i>
+        <h6 class="inline">&nbsp;{{post.likes}}</h6></a>
+      <div class="rating inline style"><i class="fa fa-star-o" data-id="1"></i><i class="fa fa-star-o" data-id="2"></i><i class="fa fa-star-o" data-id="3"></i><i class="fa fa-star-o" data-id="4"></i><i class="fa fa-star-o" data-id="5"></i></div>
+    </div>
+  </div>
+</script>
+<!-- profile template-->
+<script type="text/template" data-template="userTemplate">
+  <div class="row focus">
+    <div id="focus-user"><img class="avatar-large user" src="{{post.user.picture}}" alt="{{post.user.username}}"/>
+      <h4 class="user" id="focus-title">@{{post.user.username}}</h4>
+    </div>
+    <div id="focus-info">
+      <p>&nbsp;</p>
+      <h4 class="content text-left">{{post.user.bio}}</h4>
+      <h5 class="style text-right">{{post.user.friends}} FRIENDS</h5>
+    </div>
+  </div>
+</script>
+<!-- hashtag template-->
+<script type="text/template" data-template="hashtagTemplate">
+  <div class="row focus text-center" id="hashtag"><img src="https://uploaddeimagens.com.br/images/001/074/414/thumb/Hashtag_Icon.png?1504487498" alt="{{hashtag}}" id="hash"/>
+    <h2 id="hashtag-name">&#35;{{hashtag}}</h2>
+  </div>
+</script>
+<!-- location template-->
+<script type="text/template" data-template="locationTemplate">
+  <div class="row focus text-center" id="location"><img src="https://uploaddeimagens.com.br/images/001/074/418/thumb/Location_Icon.png?1504487658" alt="{{post.user.location}}" id="pin"/>
+    <h2 id="location-name">{{post.user.location}}</h2>
+  </div>
+</script>
+<!-- 404 template-->
+<script type="text/template" data-template="failTemplate">
+  <div class="row focus text-center" id="search-fail"><img src="https://uploaddeimagens.com.br/images/001/074/420/thumb/nothing-here.png?1504487699" alt="searched name not found" id="fail-face"/>
+    <h2 id="nothing-here">Sorry, nothing here by that name.</h2>
+    <h4 class="style-light">use @ for usernames and # for hashtags</h4>
+  </div>
+</script>
+  <script src='http://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js'></script>
+<script src='http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js'></script>
+
+  
+
+    <script  src="js/index.js"></script>
+
+
+
+
+</body>
+
+</html>

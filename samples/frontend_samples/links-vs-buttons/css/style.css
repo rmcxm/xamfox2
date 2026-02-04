@@ -1,0 +1,41 @@
+/* styles that make links and buttons look alike */
+#custom-styles:checked ~ main a, 
+#custom-styles:checked ~ main button, 
+#custom-styles:checked ~ main summary {
+  display: inline-block;
+  margin: 0.5em;
+  padding: 0.5em 1em;
+  border-radius: 0.5em;
+  border: darkorchid outset;
+  background: indigo;
+  font: bold 1.5rem sans-serif;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+#custom-styles:checked ~ main a:active,
+#custom-styles:checked ~ main button:active,
+#custom-styles:checked ~ main summary:active {
+  border-style: inset;
+}
+#custom-styles:checked ~ main *:focus {
+  outline: royalBlue 2px solid;
+  outline-offset: 0.3em;
+}
+#custom-styles:checked ~ main form,
+#custom-styles:checked ~ main details {
+  display: inline; 
+}
+
+/* styles for the accordion functions */
+#show-as-target:not(:target),
+#showme.hide
+{
+  display: none;
+}
+
+/* general page styles */
+main { margin-top: 1em; }
+p { max-width: 44em; line-height: 1.4; }
+li { max-width: 38em; }
+code { font-family: Lucida console, monospace; }

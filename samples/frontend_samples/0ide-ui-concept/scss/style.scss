@@ -1,0 +1,483 @@
+/* The version of Bourbon used in this Pen was 4.* */
+@import "bourbon";
+
+@mixin fa {
+  font: normal normal normal 14px/1 FontAwesome;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1;
+}
+
+@include keyframes(wobble) {
+  0%     { @include transform(rotate(0deg)); }
+  20%    { @include transform(rotate(2deg)); }
+  50%    { @include transform(rotate(-2deg)); }
+  100%   { @include transform(rotate(0deg)); }
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Candara", sans-serif;
+  color: white;
+  background-color: #222;
+  
+  @include display(flex);
+  @include flex-direction(column);
+}
+
+* {
+  @include box-sizing(border-box);
+}
+
+// --- UI
+
+header.main {
+  @include flex(0 0 70px);
+  
+  @include clearfix;
+  height: 70px;
+  
+  border-bottom: 4px solid #444;
+  background-color: black;
+  
+  .info,
+  .toolbar {
+    height: 100%;
+  }
+  
+  .info {
+    float: left;
+    padding: 8px;
+    padding-left: 12px;
+    
+    .title {
+      font-size: 22px;
+    }
+    .last-update {
+      margin-top: 4px;
+      font-size: 13px;
+      color: #888;
+      text-transform: uppercase;
+      
+      .value {
+        //display: inline-block;
+        margin-left: 2px;
+        font-size: 14px;
+        color: #ccc;
+        text-transform: none;
+      }
+      
+    }
+    
+  }
+  .toolbar {
+    float: right;
+    @include clearfix;
+    
+    padding: 10px;
+    
+    .action {
+      float: left;
+      cursor: pointer;
+      
+      &:not(:last-child) {
+        margin-right: 12px;
+      }
+      
+      border: 3px solid #333;
+      border-radius: 3px;
+      padding: 10px 16px;
+      
+      &:hover {
+        background-color: #1f1f1f;
+      }
+      
+      &.highlight {
+        border-top-color: rgba(yellow, 0.7);
+        //border-color: rgba(yellow, 0.7);
+        //color: yellow;
+      }
+      
+    }
+    
+  }
+  
+}
+
+footer.status {
+  @include flex(0 0 34px);
+  
+  height: 34px;
+  background-color: #333;
+  border-top: 1px solid #444;
+}
+
+.main-layout {
+  @include flex(1);
+  
+  @include display(flex);
+
+  .splitter {
+    @include flex(0 0 8px);
+    width: 8px;
+    background-color: #444;
+    cursor: e-resize;
+  }
+  
+  .result,
+  .editors {
+    width: 50%;
+  }
+  
+  .result {
+    
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    
+  }
+  .editors {
+    @include display(flex);
+    @include flex-direction(column);
+    overflow: hidden;
+    
+    .tabs {
+      position: relative;
+      z-index: 2;
+      @include flex(0 0 44px);
+      @include clearfix;
+      background-color: #111;
+      border-bottom: 4px solid #333;
+      box-shadow: 0 1px 14px 2px rgba(black, 0.2);
+      
+      // 3D bottom
+      &:after {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0; right: 0;
+        bottom: -4px;
+        height: 0;
+        border-bottom: 1px solid #202020;
+      }
+      
+      white-space: nowrap;
+      
+      .tab {
+        //float: left;
+        display: inline-block;
+        vertical-align: top;
+        
+        width: 33.32%;
+        min-width: 230px;
+        height: 100%;
+        cursor: pointer;
+        
+        text-align: left;
+        padding: 13px 14px 10px;
+        border-right: 2px solid #333;
+
+        &:not(.tab-active):hover {
+          background-color: #1a1a1a;
+        }
+
+        &.tab-active {
+          background-color: #333;
+        }
+        
+        .filename {
+          font-size: 14px;
+          color: #bbb;
+        }
+        
+        .settings,
+        .menu {
+          &:after {
+            @include fa;
+
+            display: inline-block;
+            vertical-align: top;
+            margin-top: -4px;
+            padding: 5px 8px;
+            border-radius: 3px;
+            background: #333;
+          }
+          &:hover:after {
+            background: #444;
+          }
+        }
+        &.tab-active {
+          .settings,
+          .menu {
+            &:after {
+              margin-top: -3px;
+              background: black;
+            }
+            &:hover:after {
+              background: #1f1f1f;
+            }
+          }
+        }
+        
+        .settings {
+          &:after {
+            content: "\f013";
+            margin-right: 10px;
+          }
+        }
+        .menu {
+          float: right;
+          
+          &:after {
+            content: "\f0d7";
+            margin-left: 15px;
+          }
+        }
+
+      }
+      
+    }
+    .pages {
+      position: relative;
+      z-index: 1;
+      @include flex(1);
+      //border-top: 3px solid #333;
+      
+      .page {
+        width: 100%;
+        height: 100%;
+        display: none;
+        
+        &.page-active {
+          display: block;
+        }
+      }
+      
+    }
+    
+  }
+  
+}
+
+.editor-files {
+  display: none;
+}
+
+.editor {
+  width: 100%;
+  height: 100%;
+}
+
+.popover-menu {
+  position: absolute;
+  z-index: 100;
+  background: #555;
+  border-radius: 4px;
+  //box-shadow: 0 -1px 6px 1px rgba(black, 0.2);
+  box-shadow: 0 1px 30px 1px rgba(black, 0.5);
+  padding: 7px 0;
+  
+  &:before {
+    content: '';
+    position: absolute;
+    //top: -5px;
+    top: -7px;
+    left: 0; right: 0;
+    margin: 0 auto;
+    
+    width: 0;
+    height: 0;
+    border-style: solid;
+    //border-width: 0 5px 5px 5px;
+    border-width: 0 7px 7px 7px;
+    border-color: transparent transparent #555 transparent;
+  }
+  
+  .item {
+    $h-padding: 15px;
+    $v-padding: 7px;
+    
+    position: relative;
+    padding: $v-padding $h-padding;
+    cursor: pointer;
+    
+    &:not(.item-editing):hover {
+      background-color: #333;
+    }
+    
+    .remove-action,
+    .text {
+      display: inline-block;
+      vertical-align: middle;
+    }
+    
+    .text {
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      max-width: 80%; // ???
+    }
+    
+    .remove-action {
+      float: left;
+      
+      font-size: 12px;
+      margin-right: 5px;
+      margin-left: -6px;
+      padding: 6px;
+      
+      color: rgba(white, 0.5);
+      
+      &:hover {
+        color: white;
+      }
+      
+    }
+    .text {
+      overflow: hidden;
+    }
+    
+    &.item-special {
+      font-style: italic;
+      color: #bbb;
+      text-transform: lowercase;
+      
+      margin-top: 11px;
+      
+      &:before {
+        content: '';
+        position: absolute;
+        top: -6px;
+        left: ($h-padding - 1); right: ($h-padding - 1);
+        display: block;
+        height: 0;
+        border-top: 1px solid #777;
+      }
+      
+      // --- Inline editor
+      
+      &.item-editing {
+        
+      }
+      
+      .inline-editor {
+        position: absolute;
+        top: 2px; bottom: 2px;
+        left: $h-padding; right: $h-padding;
+        background: #222;
+        border-radius: 3px;
+        padding: 4px 5px;
+        
+        @include display(flex);
+
+        &.input-invalid {
+          @include animation(wobble 0.3s ease);
+        }
+
+        input[type="text"] {
+          @include flex(1);
+          @include align-self(stretch);
+          min-width: 0;
+          @include appearance(none);
+          border: none;
+          color: white;
+          background: transparent;
+          outline: none;
+          padding: 0 3px;
+        }
+        
+        .btn {
+          @include flex(0 0 29px);
+          width: 29px;
+          margin: {
+            top: -4px;
+            bottom: -4px;
+          }
+          &:last-child {
+            margin-right: -5px;
+          }
+          
+          &:hover {
+            color: white;
+          }
+
+          &:before {
+            display: block;
+            padding: 7px;
+            @include fa;
+          }
+
+        }
+        .btn-save {
+          &:before {
+            content: "\f00c";
+          }
+        }
+        .btn-cancel {
+          &:before {
+            content: "\f00d";
+          }
+        }
+        
+      }
+      
+    }
+    
+    &.item-selected {
+      
+      &:after {
+        display: block;
+        float: right;
+        margin-top: -1px;
+        margin-left: 5px;
+        content: '\2022';
+      }
+      
+    }
+    
+  }
+  
+}
+
+// --- ACE Styling
+
+.ace_scrollbar {
+  
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  &::-webkit-scrollbar-button {
+    width: 0px;
+    height: 0px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: #555;
+    border: none;
+    border-radius: 0px;
+  }
+  &::-webkit-scrollbar-thumb:hover {
+    background: #666;
+  }
+  &::-webkit-scrollbar-thumb:active {
+    background: #666;
+  }
+  &::-webkit-scrollbar-track {
+    background: #141414;
+    border: 0px none #ffffff;
+    border-radius: 0px;
+  }
+  &::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  
+}

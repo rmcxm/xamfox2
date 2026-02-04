@@ -1,0 +1,68 @@
+.panel {
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 2px;
+}
+
+.content_text {
+  font-size: 20px;
+}
+
+.block {
+  display: inline-block;
+}
+
+#score_board {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 20px;
+}
+
+.score_section {
+  padding: 10px;
+  top: 0;
+  position: absolute;
+}
+
+.content_section {
+  padding-left: 80px;
+  left: 100px;
+}
+
+.comment_section {
+  margin-bottom: 10px;
+}
+
+.comment_content {
+  border: 1px solid #ddd;
+  width: calc(100% - 40px);
+  margin-left: 30px;
+  background-color: #f8f8f8;
+}
+
+textarea {
+  resize: none;
+  font-size: 20px;
+  width: 100%;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.visible {
+  transition: all 1s;
+  opacity: 1;
+}
+
+.invisible {
+  opacity: 0;
+}
+
+#view_more_section {
+  width: calc(100% - 40px);
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+
+body {
+  background-color: #F0F0F0;
+}

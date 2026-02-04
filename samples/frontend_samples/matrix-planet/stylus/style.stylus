@@ -1,0 +1,33 @@
+html{overflow:hidden}
+  
+#toolbar
+  position fixed
+  left 0
+  top 0
+  color white
+  background rgba(0, 0, 0, 0.5)
+  font 10pt monospace
+  padding 1em
+  height 100%
+  overflow-y auto
+  
+nav
+  padding 1em
+  border-bottom 1px solid white
+  
+nav:last-child {
+  border-bottom none
+}
+
+h2
+  margin-bottom 1em
+  
+input[type = 'number']
+  background none
+  border 1px solid white
+  color white
+  font 10pt monospace
+  margin-left 1em
+  
+button
+  margin-right 1em

@@ -1,0 +1,169 @@
+$background: #FAFAFA
+$border: #999
+$blueLight: #C1CFD9
+$blueDark: #2E3641
+
+.landing-page
+  text-align: center
+  max-width: 500px
+  margin: 0 auto
+  
+body
+  background: $background
+  .flex
+    display: flex
+    justify-content: space-between
+    @media (max-width: 320px)
+      flex-direction: column
+    .column
+      padding: 3px
+      .row
+        text-align: center
+        margin: 10px auto
+.box
+  flex: 1
+  border: 2px solid $border
+  border-radius: 10px
+  margin: 0.5rem
+  min-height: 100px
+  padding: 10px
+  background: $background
+input
+  text-align: center
+.container
+  max-width: 700px
+  margin: 0 auto
+  text-align: center
+  #choose
+    background: #E1E1E1
+    padding: 10px
+
+    //span
+      padding: 0 10px
+
+  #choose:before, #input:before, #output:before, #latex:before
+    font-weight: 600
+  
+  #output:before
+    content: "Output: "
+  #latex:before
+    content: "LaTeX Code: "
+  #latex
+    font-family: monospace
+
+  .question
+    background: #E1E1E1
+    margin: 1em auto
+    padding: 12px
+    border-radius: 10px
+  
+  
+.menu
+  background: pink
+  
+  
+.toolbar
+  background: $blueDark
+  display: flex
+
+  button, .dropdown
+    float: left
+    //width: 45px
+    background: $blueDark
+    //border: none
+    border-right: 1px solid lighten($blueDark, 10%)
+    color: $blueLight
+    //outline: none
+      
+    &:hover
+      background: lighten($blueDark, 5%)
+      color: darken($blueLight, 5%)
+
+.dropdown
+  position: relative
+  //display: inline-block
+  //text-align: left
+  width: 150px
+  button
+    width: 75px
+    border: none
+    border-right: 1px solid lighten($blueDark, 10%)
+    border-bottom: 1px solid lighten($blueDark, 10%)
+
+.dropdown-text
+  cursor: pointer
+  position: relative
+  text-indent: 10px
+  line-height: 32px
+  border-radius: 3px
+  //box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 1px 3px rgba(0, 0, 0, 0.1)
+  width: 100%
+  &:after
+    position: absolute
+    right: 6px
+    top: 15px
+    content: ''
+    width: 0px
+    height: 0px
+    border-style: solid
+    border-width: 5px 4px 0 4px
+    border-color: #555 transparent transparent transparent
+
+
+.dropdown-toggle
+  font-size: 0
+  z-index: 1
+  cursor: pointer
+  position: absolute
+  top: 0
+  border: none
+  padding: 0
+  margin: 0 0 0 1px
+  background: transparent
+  text-indent: -10px
+  height: 34px
+  width: 100%
+  &:focus
+    outline: 0
+
+.dropdown-content
+  transition: all .25s ease
+  list-style-type: none
+  position: absolute
+  z-index: 100
+  top: 32px
+  padding: 0
+  margin: 0
+  opacity: 0
+  visibility: hidden
+  //border-radius: 3px
+  //text-indent: 10px
+  line-height: 32px
+  background-color: pink
+  //border: 1px solid #ccc
+  width: 150px
+  a
+    display: block
+    &:hover
+      //background: #e8e8e8
+
+.dropdown-toggle
+  &:hover ~ .dropdown-text
+    //background-color: #e8e8e8
+  &:focus ~ .dropdown-text
+    //background-color: #e8e8e8
+    //box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) inset, 0 1px 0 rgba(255, 255, 255, 0.8)
+    z-index: 2
+    &:after
+      border-width: 0 4px 5px 4px
+      border-color: transparent transparent #555 transparent
+
+.dropdown-content:hover, .dropdown-toggle:focus ~ .dropdown-content
+  opacity: 1
+  visibility: visible
+  top: 42px
+  
+  
+  ul
+    li
+      background: $blueDark !important

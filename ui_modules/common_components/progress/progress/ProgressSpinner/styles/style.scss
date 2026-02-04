@@ -1,0 +1,26 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+
+.br-progress-spinner{
+  animation: rotate;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  margin-top: 1vh;
+  //top: 0;
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(360deg);
+    transform-origin: 8.928571428571429px 8.928571428571429px;
+  }
+
+  100% {
+    transform: rotate(0deg);
+    transform-origin: 8.928571428571429px 8.928571428571429px;
+  }
+}

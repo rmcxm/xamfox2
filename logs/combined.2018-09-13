@@ -1,0 +1,2 @@
+2018-09-13 02:48:51 [info]: Examfox https server listening at http://:::44333
+2018-09-13 02:48:58 [debug]: In setTTLUserCredCb(), args:MongoError: can't find index with key: { lastModifiedDate: 1 }

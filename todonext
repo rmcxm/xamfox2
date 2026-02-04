@@ -1,0 +1,138 @@
+bot-
+ordr improvement------------done
+
+-profile
+--view Private / Public Fields
+---Home button css-------------done
+---logger module---------------done
+---unique req id---------------done
+---generic send 200 ok func-------done
+---doNewUserRegTask()------assign userid uniq-------done
+---doNewUserRegTask()-----------set up new user folder-------done
+---UID add in cookies-------------done
+---Profile image fetch call-----------done
+---UID to be UUID---------improvement in id- short non serial alphanumeric---------done
+---Counter based new bg animation---------------
+---alert popup component------------------------
+---event listener on image, check --------------
+---save image api call
+---add profile button
+---add profile page/Form
+---basic detail fetch call
+---basic detail little far from profile pic-----
+---friendlist implement
+
+
+-accounting/auth
+--css night and day mode (user menu item picture)----------------------------
+---theming-----set diff css classes using cookie . set cookie using props (props value fetched by db)-------
+--2FA
+--Change password option
+--Change email option
+--delete account option
+--server side validation in auth module
+--add ip address in cookies
+
+
+-components---
+
+--post and comment component-------------------
+--feed (l/t) and stats (l/t, tofic) fetch------
+--user activity feed---------------------------
+--
+
+
+-q
+--Create - add tags
+--
+--
+
+-boardroom
+
+-lossless compression image 33kb to 20 kb how?
+
+-sensitive data on private blockchain for fairness!
+
+-node js clustering
+
+
+-self discovered bugs
+--navbar active hover and navbar link hover diff font weight not working with navlinkActive
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ETN address
+etnk3R87ECW84HpVV9XiVzLv1n66QpJuGPp6PgWkMkzbd2rmpr72hgNXWbvfwqQgsaGZ8vycNzj6ug8GUtdfWAHQ4JzxfVSLQc
+XMR
+45D9eeqkDZJQNSvqdVMM4ACPd3RgYHUsiWPquxqVD1uKaEnjxcv7ZchWbwaVe4vUMveKAzAiA4j8xgUi29TpKXpm3xV9Mm3
+
+-------placeholder generator
+import cv2
+import numpy as np
+img = cv2.imread("input_data/rishabh.jpg")
+from utils import *
+img2 = np.zeros((400,400,3))
+img2 = cv2.resize(img, img2.shape[0:2])
+img3 = np.copy(img2)
+img3 = preprocess_quantize(img3)
+img3 = np.copy(img3)
+img = cv2.imread("output/profileimgplaceholder.jpg")
+img3 = preprocess_quantize(img)
+img = cv2.imread("input_data/f.jpg")
+img2 = np.zeros((400,400,3))
+img2 = cv2.resize(img, img2.shape[0:2])
+img3 = preprocess_quantize(img2)
+img = cv2.imread("output/0dump.png")
+img3 = preprocess_quantize(img)
+img = cv2.imread("output/0dump.png")
+img3 = preprocess_quantize(img)
+img = cv2.imread("output/profile_image_placeholder_f2.jpg")
+img3 = preprocess_quantize(img)

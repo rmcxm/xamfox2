@@ -1,0 +1,67 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+/*********************
+VARIABLES
+**********************/
+.br-progress-main{
+  position: fixed;
+  //margin-left: 42vw;
+  margin-top: 96vh;
+  top: 0;
+  z-index: 98;
+}
+
+.br-progress-visibility-anim-fade-out {
+  opacity: 0;
+  transition-delay: 1s;
+
+  //-webkit-animation: fadeOut;
+	//animation: fadeOut;
+  //animation-iteration-count: 1;
+  //animation-duration: 0.1s;
+}
+.br-progress-visibility-anim-fade-in {
+  //-webkit-animation: fadeIn;
+  opacity: 1;
+  //visibility: visible;
+  transition-delay: 0.5s;
+
+	//animation: fadeIn;
+  //animation-iteration-count: 1;
+  //animation-duration: 3s;
+}
+@keyframes fadeOut{
+  0% {
+    opacity: 1;
+    //visibility: true;
+  }
+  100% {
+    opacity: 0;
+    //visibility: false;
+  }
+}
+@-webkit-keyframes fadeOut{
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes fadeIn{
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@-webkit-keyframes fadeIn{
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

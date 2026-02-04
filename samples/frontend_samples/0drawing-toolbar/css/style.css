@@ -1,0 +1,41 @@
+.tools {
+  position: absolute;
+  top: 10vh;
+  left: 0;
+  background-color: #889;
+  border: 1px solid #6e6e80;
+  border-left: 0;
+}
+.tools > li {
+  margin: 8px 8px;
+}
+.tools > li.separator {
+  margin: 8px 4px;
+  border-top: 1px solid #6e6e80;
+  border-bottom: 1px solid #a3a3b1;
+}
+.tool-btn > label {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  border: 1px solid #4b4b57;
+  font-size: 12px;
+  border-radius: 2px;
+  padding: 8px;
+  color: #cdcdd4;
+  background-color: #889;
+  box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2), inset 1px 1px 1px rgba(255, 255, 255, 0.3), inset -1px -1px 1px rgba(0, 0, 0, 0.3);
+  transition: background-color 125ms;
+}
+.tool-btn > input[type=radio] {
+  position: absolute;
+  font-size: 0;
+  left: -100%;
+}
+.tool-btn > input[type=radio]:checked + label {
+  background-color: #4b4b57;
+  box-shadow: inset 1px 1px 1px rgba(0, 0, 0, 0.3);
+}
+.tool-btn > input[type=radio]:focus + label {
+  box-shadow: 0 0 15px 1px #3498db;
+}

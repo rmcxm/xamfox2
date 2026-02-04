@@ -1,0 +1,92 @@
+2018-07-22 00:43:54 [info]: Examfox https server listening at http://%s:%s
+2018-07-22 00:44:50 [info]: Examfox https server listening at http://:::44333
+2018-07-22 00:46:47 [info]: Examfox https server listening at http://:::44333
+2018-07-22 00:46:47 [debug]: In setTTLUserCredCb(), args:MongoError: can't find index with key: { lastModifiedDate: 1 }
+2018-07-22 00:46:47 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 00:54:17 [info]: Examfox https server listening at http://:::44333
+2018-07-22 00:54:17 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 00:54:18 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 00:58:01 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 00:58:01 [debug]: Request Id: 2ed51f80-8d1c-11e8-84cc-1fb22a2da134
+2018-07-22 00:58:02 [debug]: false
+2018-07-22 00:58:02 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 00:58:02 [debug]: Request Id: 2ed51f80-8d1c-11e8-84cc-1fb22a2da134
+2018-07-22 00:58:02 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:08:39 [info]: Examfox https server listening at http://:::44333
+2018-07-22 01:08:39 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:08:41 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:08:41 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:08:41 [debug]: Request Id: ac2eb3f0-8d1d-11e8-bd07-e15bb90c45fc
+2018-07-22 01:08:41 [debug]: cookieVerifyCb() items:[object Object]items.length > 0: true
+2018-07-22 01:08:41 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:08:41 [debug]: Request Id: ac2eb3f0-8d1d-11e8-bd07-e15bb90c45fc
+2018-07-22 01:08:41 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:10:03 [info]: Examfox https server listening at http://:::44333
+2018-07-22 01:10:03 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:10:03 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:10:04 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:10:04 [debug]: Request Id: dda5aab0-8d1d-11e8-b220-d5a504134cfe
+2018-07-22 01:10:04 [debug]: cookieVerifyCb() items:[object Object]items.length > 0: true
+2018-07-22 01:10:04 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:10:04 [debug]: Request Id: dda5aab0-8d1d-11e8-b220-d5a504134cfe
+2018-07-22 01:10:04 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:10:44 [info]: Examfox https server listening at http://:::44333
+2018-07-22 01:10:45 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:10:45 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:10:45 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:10:45 [debug]: Request Id: f642c8a0-8d1d-11e8-94f6-d15a7bcb6019
+2018-07-22 01:10:46 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T19:40:04.889Z"}]items.length > 0: true
+2018-07-22 01:10:46 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:10:46 [debug]: Request Id: f642c8a0-8d1d-11e8-94f6-d15a7bcb6019
+2018-07-22 01:10:46 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:15:47 [info]: Examfox https server listening at http://:::44333
+2018-07-22 01:15:47 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:15:48 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:15:48 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:15:48 [debug]: Request Id: aa929ab0-8d1e-11e8-8064-19a5532ebab7
+2018-07-22 01:15:48 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T19:40:46.180Z"}], items.length > 0: true
+2018-07-22 01:15:48 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:15:48 [debug]: Request Id: aa929ab0-8d1e-11e8-8064-19a5532ebab7
+2018-07-22 01:15:48 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:32:10 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:32:10 [debug]: Request Id: f41b4d60-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:11 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T19:45:48.657Z"}], items.length > 0: true
+2018-07-22 01:32:11 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:32:11 [debug]: Request Id: f41b4d60-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:11 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:32:15 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:32:15 [debug]: Request Id: f6accdb0-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:15 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T20:02:11.100Z"}], items.length > 0: true
+2018-07-22 01:32:15 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:32:15 [debug]: Request Id: f6accdb0-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:15 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:32:17 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:32:17 [debug]: Request Id: f83b8400-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:17 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T20:02:15.358Z"}], items.length > 0: true
+2018-07-22 01:32:17 [debug]: cookieVerifyMain() items[0].useremail:undefined
+2018-07-22 01:32:17 [debug]: Request Id: f83b8400-8d20-11e8-8064-19a5532ebab7
+2018-07-22 01:32:17 [debug]: cookieVerifyMain() items[0].useremail:undefined, sessionId:
+2018-07-22 01:40:37 [info]: Examfox https server listening at http://:::44333
+2018-07-22 01:40:38 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:40:38 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 01:40:43 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:40:43 [debug]: Request Id: 25caeae0-8d22-11e8-995b-3f63d5fff630
+2018-07-22 01:40:43 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T20:02:17.972Z"}], items.length > 0: true
+2018-07-22 01:40:43 [debug]: cookieVerifyMain() items[0].useremail: undefined
+2018-07-22 01:40:43 [debug]: Request Id: 25caeae0-8d22-11e8-995b-3f63d5fff630
+2018-07-22 01:40:43 [debug]: cookieVerifyMain() items[0].useremail: undefined, sessionId: 
+2018-07-22 01:40:46 [debug]: Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 01:40:46 [debug]: Request Id: 27b1ac40-8d22-11e8-995b-3f63d5fff630
+2018-07-22 01:40:46 [debug]: cookieVerifyCb() items:[{"_id":{"useremail":"rmis7170@gmail.com","sessionId":"KBqTzK9ellHFlqNijEsk"},"sessionCookie":"YNz9DC6jLW3whFg9jVll","lastModifiedDate":"2018-07-21T20:10:43.905Z"}], items.length > 0: true
+2018-07-22 01:40:46 [debug]: cookieVerifyMain() items[0].useremail: undefined
+2018-07-22 01:40:46 [debug]: Request Id: 27b1ac40-8d22-11e8-995b-3f63d5fff630
+2018-07-22 01:40:47 [debug]: cookieVerifyMain() items[0].useremail: undefined, sessionId: 
+2018-07-22 02:04:42 [info]: Examfox https server listening at http://:::44333
+2018-07-22 02:04:42 [debug]: In setTTLUserCredCb(), args:MongoError: can't find index with key: { lastModifiedDate: 1 }
+2018-07-22 02:04:43 [debug]: In setTTLUserCredCb(), args:null
+2018-07-22 02:05:22 [debug]: Req Id: 9758b680-8d25-11e8-b1f5-e944f8a09907 Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 02:05:32 [debug]: Req Id: 9d7384a0-8d25-11e8-b1f5-e944f8a09907 Request cookies: req.cookies.useremail: rmis7170@gmail.com, req.cookies.sessionId: KBqTzK9ellHFlqNijEsk, req.cookies.sessAuthId: YNz9DC6jLW3whFg9jVll
+2018-07-22 02:05:49 [debug]: Req Id: a7743f80-8d25-11e8-b1f5-e944f8a09907 Request cookies: req.cookies.useremail: undefined, req.cookies.sessionId: undefined, req.cookies.sessAuthId: undefined
+2018-07-22 02:05:58 [debug]: Req Id: acd70840-8d25-11e8-b1f5-e944f8a09907 Request cookies: req.cookies.useremail: undefined, req.cookies.sessionId: undefined, req.cookies.sessAuthId: undefined
+2018-07-22 02:05:58 [debug]: Req Id: acd70840-8d25-11e8-b1f5-e944f8a09907 userProfileLoginUser() items:[{"_id":{"useremail":"rmis7170@gmail.com"},"password":"server123","veri_token":"12d4828abaa2ba6fc7498ee32c1dab19yQFdOK5bh5uH5HZym5XT","verified":true}], items.length > 0: true
+2018-07-22 02:05:58 [debug]: Req Id: acd70840-8d25-11e8-b1f5-e944f8a09907 loginUserMain() items[0].password:"server123"

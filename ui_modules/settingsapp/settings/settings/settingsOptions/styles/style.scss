@@ -1,0 +1,57 @@
+@import "./../../../../../../node_modules/compass-mixins/lib/compass/css3";
+@import "../../../../../common/styles/common.scss";
+
+
+
+
+/*********************
+VARIABLES
+**********************/
+.br-general-settings{
+	
+}
+.br-general-settings-header{
+	text-decoration: none;
+    font-size: 1.3rem;
+    font-family: Montserrat,Cantarell,sans-serif;
+    font-weight: 600;
+    color: $c-font;
+    
+}
+.br-general-settings-header-right{
+	align-self: right;
+	align-items: right;	
+	text-decoration: none;
+    font-size: 0.8rem;
+    font-family: Cantarell,Montserrat,sans-serif;
+    font-weight: 200;
+    color: $c-font;
+
+}
+
+.br-general-settings-theme{
+    font-family: Cantarell,Montserrat,sans-serif;
+    color: $c-font;
+}
+.br-general-settings-theme-themes{
+	//align-self: flex-start;
+	//align-items: flex-start;	
+
+	select{
+	    //height: 100%;
+	    //padding-left: 1vh;
+	    //margin-left: 1vh;
+	    //background: transparent;
+	    border: transparent;
+	    //font-size: 2vh;
+	    //font-family: Montserrat,Cantarell,sans-serif;
+	    //font-weight: 300;
+	    //-webkit-appearance:none;
+	    /*text-decoration: none;*/
+	    //color: white;
+	    /*&:hover {
+	      background: transparent;
+    	}*/
+
+  }
+}

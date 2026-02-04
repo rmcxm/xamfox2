@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="UTF-8">
+  <title>Links vs Buttons</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+      <link rel="stylesheet" href="css/style.css">
+
+  
+</head>
+
+<body>
+
+  <input id="custom-styles" type="radio" name="styles" checked><label for="custom-styles">Custom Styles</label>
+<input id="default-styles" type="radio" name="styles"><label for="default-styles">Default Styles</label>
+
+<main>
+<a href="https://example.com">This is a link</a>
+<form action="https://example.com">
+  <button>This is a button</button>
+</form>
+<p>Both of the above interactive elements will open a new page if you activate them. If you [ctrl|cmd]-click or middle-click, in most browsers, that page will open in a separate tab.  I could have added a <code>target</code> attribute to either to make the new-tab behavior the default.</p>
+<a href="#show-as-target">This is a different type of link</a>
+<img id="show-as-target" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/91525/heart.svg" />
+<button type="button" onclick="showme.classList.toggle('hide');">This is a different type of button</button>
+<img id="showme" class="hide" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/91525/heart.svg" />
+<details>
+  <summary>This isn't a button or a link</summary>
+<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/91525/heart.svg" />
+</details>
+<p>All of the above interactive elements, on activation, will cause new content to appear on this page (in browsers that support details/summary).  All three approaches are used in real websites for tab or accordion layouts.</p>
+
+<p><strong>There is no fundamental, functional difference between a link and a button on the web, as far as the actions they trigger.</strong>  Buttons and links can <i>both</i> be used to modify the current page or to fetch a new one.  And you don't need something hacky like a <code>javascript:</code> URL to do it.</p>
+
+<p>So it's no surprise that most web developers/designers see nothing wrong with styling a link to look like a button, when it is a standalone element (instead of a linked phrase within paragraph text).  Buttons are also sometimes styled like links, to make them look interactive-but-less-important.</p>
+
+<p>However, we still need to be aware of the important differences in UX between links and buttons:</p>
+<ul>
+  <li>different names for the element when described by screen readers or voice-control systems</li>
+  <li>different default styles and layout</li>
+  <li>different default cursor styles</li>
+  <li>different default keyboard activation methods (spacebar vs enter-only)</li>
+  <li>in some browsers (WebKit), differences in whether the element is included in the tab order by default</li>
+  <li>for links vs form-buttons, differences in whether the browser will let you easily discover the target URL</li>
+</ul>
+
+<p>These differences may be arbitrary. They may be unrelated to the primary interaction. But they are real. And they're a pain in the arse.  Sometimes a button-link will cause a page refresh. Sometimes it won't. Sometimes I can right-click on a button-link and grab the URL. Sometimes I can't. Sometimes I can control-click so that it opens in a new tab. Sometimes I can't.</p>
+
+<p>And there's nothing about the visible UX&mdash;with default styles or with real-world styles&mdash;that tells me which is which.</p>
+</main>
+  
+  
+
+</body>
+
+</html>

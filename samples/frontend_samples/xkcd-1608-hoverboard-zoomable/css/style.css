@@ -1,0 +1,13 @@
+#map{
+  width:100vw;
+  height:100vh;
+}
+body{
+  margin:0;
+  
+}
+.leaflet-tile[src$="#xkcd-ray"]{
+  -webkit-filter:brightness(12800%) invert() !important;
+          filter:brightness(12800%) invert() !important;
+   
+}

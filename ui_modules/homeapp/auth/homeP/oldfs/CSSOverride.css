@@ -1,0 +1,74 @@
+.nav
+  background-color: black
+
+.navbar
+  background-color: black
+
+.nav-justified
+  background-color: black
+  .hover
+    background-color: black
+    color: black
+
+.centered
+  text-align: center
+
+
+.navbar-default
+  background-color: black
+
+.navbar-header
+  background-color: black
+  text-align: center
+  float: left
+
+.img-center
+  display: block
+  padding-top: 7px
+  margin-left: auto
+  margin-right: auto
+  width: 70% /*Key Parameter*/
+  position: relative /*Key Parameter*/
+  float: center /*Key Parameter*/
+  text-align: center /*Key Parameter*/
+
+.img-left
+  float: left
+  text-align: left
+
+.img-right
+  float: right
+  text-align: right
+
+.navbar-collapse
+  background-color: black
+
+.navbar-nav
+  background-color: black
+
+.navbar-brand
+  background-color: black
+  padding-top: 7px
+  position: relative
+  left: 0
+  text-align: center
+  left-margin: 100
+
+.container-fluid
+  background-color: black
+
+.navbar-toggle
+  background-color: black
+
+.navbar-brand
+  background-color: black
+
+.active
+  background-color: lightgreen
+  color: white
+
+.collapse
+  background-color: black
+
+.form-group
+  background-color: black

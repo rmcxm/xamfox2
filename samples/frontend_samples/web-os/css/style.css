@@ -1,0 +1,147 @@
+body{
+overflow: hidden;
+height: 700px;
+width:100%;
+margin: 0px;
+padding: 50px;
+font-family: "Lucida Grande", sans-serif;
+font-size: 12px;
+  -webkit-user-select: none;
+
+background: -moz-linear-gradient(top left, #33799d, #e8ebb4);
+background: -o-linear-gradient(top left, #33799d, #e8ebb4);
+background: -webkit-linear-gradient(top left, #33799d, #e8ebb4);
+background: linear-gradient(to bottom right, #33799d, #e8ebb4);
+
+}
+
+.window {
+    overflow: hidden;
+    z-index:5;
+  position:absolute;
+    display: block;
+  background-color: #ededed;
+  -moz-box-shadow: rgba(0, 0, 0, 0.1) 1px 1px, rgba(0, 0, 0, 0.1) -1px -1px, rgba(0, 0, 0, 0.1) 1px -1px, rgba(0, 0, 0, 0.1) -1px 1px, rgba(0, 0, 0, 0.8) 0 0 70px;  -webkit-box-shadow: rgba(0, 0, 0, 0.1) 1px 1px, rgba(0, 0, 0, 0.1) -1px -1px, rgba(0, 0, 0, 0.1) 1px -1px, rgba(0, 0, 0, 0.1) -1px 1px, rgba(0, 0, 0, 0.8) 0 0 70px;  box-shadow: rgba(0, 0, 0, 0.1) 1px 1px, rgba(0, 0, 0, 0.1) -1px -1px, rgba(0, 0, 0, 0.1) 1px -1px, rgba(0, 0, 0, 0.1) -1px 1px, rgba(0, 0, 0, 0.8) 0 0 70px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  min-width: 600px;
+  min-height: 350px;
+  margin: 0 auto;
+}
+
+#toolbar {
+cursor:move;
+height: 25px;
+position: relative;
+display: block;
+border-bottom: solid 1px #686868;
+background: -moz-linear-gradient(#e4e4e4, #b8b7b8);
+background: -o-linear-gradient(#e4e4e4, #b8b7b8);
+background: -webkit-linear-gradient(#e4e4e4, #b8b7b8);
+background: linear-gradient(#e4e4e4, #b8b7b8);
+-moz-box-shadow: #f1f1f1 0 1px inset;
+-webkit-box-shadow: #f1f1f1 0 1px inset;
+box-shadow: #f1f1f1 0 1px inset;
+-moz-border-radius: 6px 6px 0 0;
+-webkit-border-radius: 6px;
+border-radius: 6px 6px 0 0;
+}
+
+#windowname {
+text-align: center;
+font-size: 13px;
+line-height: 23px;
+}
+
+.lights:hover {
+background-color: #DB0100;
+content: '+';
+}
+
+.lights {
+cursor:pointer;
+position: absolute;
+display: inline;
+left: 4px;
+background-color: #f24443;
+width: 12px;
+height: 12px;
+display: block;
+margin: 5px 4px 4px 4px;
+float: left;
+position: relative;
+background-image: -moz-radial-gradient(6px 18px, rgba(255, 255, 255, 0.7) 2px, rgba(255, 255, 255, 0) 5px), -moz-radial-gradient(6px -1px, #ffffff 1px, rgba(255, 255, 255, 0) 3px);
+background-image: -o-radial-gradient(6px 18px, rgba(255, 255, 255, 0.7) 2px, rgba(255, 255, 255, 0) 5px), -o-radial-gradient(6px -1px, #ffffff 1px, rgba(255, 255, 255, 0) 3px);
+background-image: -webkit-radial-gradient(6px 18px, rgba(255, 255, 255, 0.7) 2px, rgba(255, 255, 255, 0) 5px), -webkit-radial-gradient(6px -1px, #ffffff 1px, rgba(255, 255, 255, 0) 3px);
+background-image: radial-gradient(6px 18px, rgba(255, 255, 255, 0.7) 2px, rgba(255, 255, 255, 0) 5px), radial-gradient(6px -1px, #ffffff 1px, rgba(255, 255, 255, 0) 3px);
+-moz-box-shadow: rgba(0, 0, 0, 0.9) 0 1px 4px inset, rgba(255, 255, 255, 0.5) 0 1px;
+-webkit-box-shadow: rgba(0, 0, 0, 0.9) 0 1px 4px inset, rgba(255, 255, 255, 0.5) 0 1px;
+box-shadow: rgba(0, 0, 0, 0.9) 0 1px 4px inset, rgba(255, 255, 255, 0.5) 0 1px;
+-moz-border-radius: 100px;
+-webkit-border-radius: 100px;
+border-radius: 100px;
+}
+
+textarea {
+margin-top: 5px;
+width: 99%;
+min-height: 309px;
+height: 100%;
+max-width: 106%;
+border: 0;
+background-color: #ededed;
+resize: horizontal;
+}
+
+.icon {
+padding: 10px;
+width: 70px;
+height: 70px;
+float: left;
+background: rgba(68, 68, 68, 0.08);
+margin: 5px;
+cursor: pointer;
+color: #fff;
+font-size: 35px;
+text-align: center;
+}
+
+.icon p {
+margin: 10px;
+font-size: 14px;
+color: #FFFFFF;
+}
+
+.icon:hover {
+background: rgba(68, 68, 68, 0.2);
+transition: all .3s linear;
+-o-transition: all .3s linear;
+-moz-transition: all .3s linear;
+-webkit-transition: all .3s linear;
+}
+
+#icons {
+width: 200px;
+height: 100%;
+float: left;
+}
+
+#sidebar {
+float: right;
+width: 250px;
+height: 100%;
+right: 0;
+top: 0;
+position: absolute;
+opacity: .4;
+overflow: hidden;
+}
+
+#sidebar:hover {
+opacity: 0.8;
+transition: all .5s linear;
+-o-transition: all .5s linear;
+-moz-transition: all .5s linear;
+-webkit-transition: all .5s linear;
+}

@@ -1,0 +1,65 @@
+
+mixin header( message )
+    li.context__header= message
+
+
+h1 Right click <strong>anywhere</strong> for <strong>sharezies</strong>!
+p Now with updated collision detection, and more friends!!
+     
+
+ul.context
+    +header( "Share" )
+    
+    li.context__item.context__item--twitter
+        a(href="#")
+            i.pre.entypo-twitter 
+            | Tweet this
+    
+    li.context__item.context__item--facebook
+        a(href="#")
+            i.pre.entypo-facebook-squared 
+            | Post to Facebook
+    
+    li.context__item.context__item--google.context__item--nope
+        a(href="#", title="lol, not likely")
+            | Post to Google+
+    
+    li.context__item.context__item--pinterest
+        a(href="#")
+            i.pre.entypo-pinterest 
+            | Pin this
+            
+    li.context__divider
+    
+    li.context__item.context__item--email
+        a(href="#")
+            | Email to a friend
+        i.post.entypo-right-open
+        
+        ul.context.context--sub
+        
+            li.context__item
+                a(href="#")
+                    | Anita
+                    
+            li.context__item
+                a(href="#")
+                    i.pre.entypo-check 
+                    | Jennifer
+                    
+            li.context__item
+                a(href="#")
+                    | Dave
+                    
+            li.context__item
+                a(href="#")
+                    | Hiro
+                    
+            li.context__item
+                a(href="#")
+                    | Yoona
+            
+    
+    li.context__item.context__item--email
+        a(href="#")
+            | Save for later

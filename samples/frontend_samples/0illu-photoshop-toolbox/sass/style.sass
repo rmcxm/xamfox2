@@ -1,0 +1,166 @@
+$e-red: #F28973
+$e-yellow: #FFE07D
+$e-shadow: 0 5px 20px 5px rgba(0,0,0,0.15)
+
+body
+  font-family: 'open sans', 'roboto', 'helvetica', san-serif
+  font-size: 12px
+  background-color: #000
+  
+#toolbar-wrap
+  width: 600px
+  margin: 0 auto
+  background-color: #fff
+  display: flex
+  justify-content: space-between
+  box-sizing: border-box
+  & > div
+    min-height: 20px
+    min-width: 20px
+
+// --
+// Tool Bar
+
+#toolbar
+  width: 80px
+  position: relative
+  height: 690px
+  // background-color: #606060
+  img
+    width: 38px
+  .mover
+    position: absolute
+    right: 0
+    top: 3px
+    width: 3px
+    height: 31px
+    background-color: $e-red
+    transition: all .5s cubic-bezier(.87,-.41,.19,1.44)
+    box-shadow: -1px 0 8px 0 rgba(0,0,0,.3)
+  ul
+    list-style: none
+    display: flex
+    flex-direction: column
+    align-items: center
+    margin: 0 auto
+    padding: 7px 0 16px 4px
+    height: 100%
+    box-sizing: border-box
+    position: absolute
+    top: 0
+    bottom: 0
+    li
+      width: 34px
+      height: 24px
+      display: block
+      margin-left: -2px
+      color: transparent
+      box-sizing: border-box
+      border-radius: 2px
+      transition: all .2s ease
+      border: 1px solid transparent
+      position: relative
+      font-size: 0
+      & + li
+        margin-top: 3px
+      &:last-child
+        //the last tool - Screen Mode
+        position: absolute
+        bottom: 4px
+        left: 4px
+      &:nth-last-child(2)
+        //ths - Quick Mask Tool
+        position: absolute
+        bottom: 31px
+        left: 4px
+      &:nth-last-child(3)
+        //the Foreground & Background Color
+        position: absolute
+        bottom: 60px
+        height: 54px
+        left: 4px
+      &:hover
+        border: 1px solid $e-yellow
+        cursor: pointer
+        box-shadow: 0 2px 10px rgba(0,0,0,.5)
+        &:before
+          background-color: $e-yellow
+          width: 20px
+        &:after
+          background-color: $e-yellow
+          box-shadow: 0 3px 8px rgba(0,0,0,.3)
+      &.active
+        border: 1px solid $e-red
+        cursor: pointer
+        &:before
+          background-color: $e-red
+          width: 20px
+        &:after
+          background-color: $e-red
+      &:before
+        content: ""
+        position: absolute
+        width: 0
+        height: 1px
+        background-color: #CCCCCC
+        margin-top: 11px
+        right: -21px
+        // display: none
+        transition: width .3s ease-out
+      &:after
+        width: 10px
+        height: 10px
+        background-color: #CCCCCC
+        display: block
+        margin: 6px 0
+        padding: 0
+        border-radius: 50%
+        position: absolute
+        content: ""
+        left: 50px
+        transition: all .3s ease-in
+        
+  
+// --  
+// Tool Details
+
+#tool-detail
+  // background-color: #f0f0f0
+  width: 520px
+  background-color: #fff
+  #detail-body
+    border-left: 1px solid #d4d4d4
+    height: 100%
+    background-color: #fff
+    
+  .detail-section
+    display: block
+    height: 0
+    overflow: hidden
+    opacity: 0
+    transition: all .3s ease
+    &.active
+      display: block
+      overflow: visible
+      opacity: 1
+    
+    header
+      padding: 25px
+      background-color: #000
+      background-image: linear-gradient(-188deg, #EEF2F3 0%, #C4E0E5 83%)
+      
+      h3
+        font-size: 2.5em
+        margin-bottom: 0
+        text-transform: uppercase
+        font-weight: 400
+        letter-spacing: 0.1em
+        color: #454D56
+      img
+        box-shadow: $e-shadow
+    
+    content
+      p
+        font-size: 1.6em
+        padding: 25px
+        color: #4a4a4a
